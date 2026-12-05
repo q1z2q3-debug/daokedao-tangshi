@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="钟字字源图：一口吊着的钟">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">钟 · 一 口 吊 着 的 钟</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：铜钟 -->
+  <!-- 钟架横梁 -->
+  <line x1="150" y1="164" x2="350" y2="164" stroke="#1f2328" stroke-width="6" stroke-linecap="round"/>
+  <!-- 钮 -->
+  <path class="ink" d="M228 200 C228 186 236 176 242 172" stroke-width="6"/>
+  <path class="ink" d="M272 200 C272 186 264 176 258 172" stroke-width="6"/>
+  <!-- 钟体 -->
+  <path class="bronze" d="M212 206 C212 198 288 198 288 206 L304 316 C304 334 196 334 196 316 Z"/>
+  <!-- 口沿 -->
+  <path class="ink" d="M196 318 C196 336 304 336 304 318" stroke-width="5"/>
+  <!-- 纹 -->
+  <path class="ink" d="M216 248 L284 248" stroke-width="2" opacity="0.4"/>
+  <path class="ink" d="M212 278 L288 278" stroke-width="2" opacity="0.4"/>
+  <!-- 钟舌 -->
+  <line x1="250" y1="300" x2="250" y2="350" stroke="#1f2328" stroke-width="5"/>
+  <circle cx="250" cy="359" r="10" fill="#1f2328"/>
+  <!-- 撞木 -->
+  <line x1="306" y1="298" x2="352" y2="282" stroke="#1f2328" stroke-width="9" stroke-linecap="round"/>
+  <!-- 声 -->
+  <g stroke="#9b2d20" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8">
+    <path d="M368 286 q 14 12 0 26"/>
+    <path d="M384 278 q 20 20 0 42"/>
+  </g>
+
+  <text class="lab" x="250" y="440" text-anchor="middle">吊 在 梁 上 ， 一 撞 才 响</text>
+  <text class="lab" x="250" y="468" text-anchor="middle">钟 声 不 是 敲 出 来 的 ， 是 传 出 去 的</text>
+
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">钟</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">钅 ＋ 中（中是声）</text>
+
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">钟 是 形 声 字 ： 钅 说 它 是 铜 做 的 ， 中 只 管 声 音 （ 古 音 与 「 钟 」 近 ） 。</text>
+  <text class="cap2" x="60" y="584">钟 声 的 特 点 是 「 远 」 ： 撞 的 地 方 在 寺 里 ， 听 的 地 方 在 船 上 ， 中 间 是 水 和 夜 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 夜 半 钟 声 到 客 船 」： 一 个 「 到 」 字 ， 钟 声 自 己 走 过 来 了 ——</text>
+  <text class="cap2" x="60" y="680">诗 人 没 有 去 听 ， 是 钟 声 找 到 了 他 。 这 一 字 ， 全 诗 就 活 了 。</text>
+</svg>
