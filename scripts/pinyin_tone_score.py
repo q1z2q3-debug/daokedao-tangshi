@@ -73,7 +73,9 @@ def build(title, lesson, phrases, out, bg="#f7f4ec", embed=False, hint="红 线 
         o.append(f'<line x1="{GX1}" y1="{gt}" x2="{GX1}" y2="{gb}" stroke="{GREY}" stroke-width="1.2"/>')
 
         for i, (ch, py, tone) in enumerate(row):
-            cx = GX0 + SLOT * i + SLOT / 2
+            span = len(row)
+            off = (5 - span) * SLOT / 2 if span < 5 else 0
+            cx = GX0 + off + SLOT * i + SLOT / 2
             ln = LEN_PING if tone in PING else LEN_ZE
             x0 = cx - ln / 2
             pts = [(x0 + t * ln, gb - (v - 1) * LV_H) for t, v in TONE[tone]]

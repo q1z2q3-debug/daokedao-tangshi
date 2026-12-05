@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="浮字字源图：水在旁，爪下有子，托在水面">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">浮 · 一 只 爪 ， 托 着 一 个 孩 子</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：爪下有子，浮在水上 -->
+  <g stroke="#4a7a96" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M120 372 C 160 362, 200 382, 240 372 C 280 362, 320 382, 360 372"/>
+    <path d="M120 398 C 160 388, 200 408, 240 398 C 280 388, 320 408, 360 398"/>
+  </g>
+  <!-- 子 -->
+  <circle class="ink" cx="240" cy="300" r="15"/>
+  <path class="ink" d="M240 315 L240 340"/>
+  <path class="ink" d="M240 340 L224 356"/>
+  <path class="ink" d="M240 340 L256 356"/>
+  <path class="ink" d="M222 326 L258 326"/>
+  <!-- 爪：三指覆在子上方 -->
+  <g class="ink" stroke-width="3.6">
+    <path d="M206 268 C 214 250, 220 240, 224 232"/>
+    <path d="M240 262 C 240 244, 240 234, 240 224"/>
+    <path d="M274 268 C 266 250, 260 240, 256 232"/>
+  </g>
+  <text class="lab" x="240" y="448" text-anchor="middle">上 面 是 爪 ， 爪 下 是 子</text>
+  <text class="lab" x="240" y="476" text-anchor="middle">爪 托 着 子 ， 就 是 孚</text>
+
+  <text class="red" x="430" y="330" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="740" y="356" font-size="190" text-anchor="middle">浮</text>
+  <text class="lab" x="740" y="410" text-anchor="middle">氵 ＋ 孚（孚是声）</text>
+
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">水 在 一 边 ， 爪 托 着 子 在 另 一 边 —— 托 得 住 ， 就 是 浮 。</text>
+  <text class="cap2" x="60" y="584">「 孚 」 本 是 鸟 爪 覆 在 蛋 上 孵 着 ， 后 来 引 出 「 相 信 」 的 意 思 ： 托 得 住 ， 才 信 得 过 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 白 毛 浮 绿 水 」—— 不 是 漂 着 随 水 走 ， 是 被 水 托 住 了 。一个字，写尽鹅的稳。</text>
+  <text class="cap2" x="60" y="680">下 一 句 「 红 掌 拨 清 波 」才 动 —— 先 稳 ， 后 动 ， 这 是 骆 宾 王 七 岁 时 看 见 的 次 序 。</text>
+</svg>
