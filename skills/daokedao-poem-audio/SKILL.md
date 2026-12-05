@@ -62,7 +62,9 @@ TTS 出来的音高常在 170–240 Hz，偏女偏高，**必须降调**：
 ffmpeg -i 原.wav -af "rubberband=pitch=0.65" 降.wav   # ratio = 目标/实测，目标 115 Hz
 ```
 
-`rubberband=pitch=r` 只改音高不改时长，比 `atempo` 干净得多（atempo 会连辅音一起拉长，听起来像慢放）。降调后必过 `poem_audio.py voicemark`，落在 100–128 Hz 才算过关。
+`rubberband=pitch=r:formant=preserved:pitchq=quality`：只改音高不改时长，`formant=preserved` 保住共振峰，压到 115 Hz 也不糊（去掉它、降幅超过 0.7 就会像 008 首版那样咬字全乱）。
+
+**真正的判据是 ASR，不是 voicemark。** voicemark 会锁到次谐波：008 源 150.7 Hz 被读成 78.9 Hz，按它算降调比必错。做法是先 ASR 一句，再据此定 pitch；改完再 ASR 一次复核。
 
 ### 三条门槛
 
