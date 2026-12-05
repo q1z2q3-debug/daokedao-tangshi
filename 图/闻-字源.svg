@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="闻字字源图：门里有耳，是为闻">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:21px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .op{fill:#9b2d20;font-family:"Noto Serif CJK SC",serif;font-size:56px}
+    </style>
+  </defs>
+
+  <rect class="paper" x="0" y="0" width="1000" height="640"/>
+
+  <!-- 门框底纹 -->
+  <g stroke="#c9bfa9" stroke-width="1.4" fill="none" opacity="0.55">
+    <rect x="60" y="70" width="880" height="360"/>
+    <line x1="500" y1="70" x2="500" y2="430"/>
+  </g>
+
+  <!-- 一、門 -->
+  <text class="glyph" x="170" y="300" font-size="170" text-anchor="middle">門</text>
+  <text class="lab" x="170" y="360" text-anchor="middle">一 扇 門</text>
+
+  <text class="op" x="300" y="270" text-anchor="middle">+</text>
+
+  <!-- 二、耳 -->
+  <text class="glyph" x="420" y="300" font-size="150" text-anchor="middle">耳</text>
+  <text class="lab" x="420" y="360" text-anchor="middle">一 隻 耳 朵</text>
+
+  <text class="op" x="540" y="270" text-anchor="middle">=</text>
+
+  <!-- 三、聞 -->
+  <text class="glyph red" x="700" y="310" font-size="210" text-anchor="middle">聞</text>
+  <text class="lab" x="700" y="360" text-anchor="middle">今 字 · 聞</text>
+
+  <!-- 分隔 -->
+  <line x1="80" y1="440" x2="920" y2="440" stroke="#d8d2c4" stroke-width="1"/>
+
+  <text class="cap" x="500" y="500" text-anchor="middle">門 裡 有 耳 ， 是 為 聞</text>
+  <text class="cap2" x="500" y="545" text-anchor="middle">聞 ＝ 聽 見</text>
+  <text class="cap2" x="500" y="590" text-anchor="middle" font-size="19">今 人 聞 香 ， 古 人 聞 聲 　 · 　 一 個 字 ， 從 耳 朵 搬 到 了 鼻 子</text>
+</svg>

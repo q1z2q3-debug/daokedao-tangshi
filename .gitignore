@@ -1,0 +1,4 @@
+音频/*.wav
+图/*.png
+/tmp/
+.DS_Store

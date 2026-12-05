@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="穷字字源图：穴下藏躬，是为穷">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:21px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .op{fill:#9b2d20;font-family:"Noto Serif CJK SC",serif;font-size:56px}
+    </style>
+  </defs>
+
+  <rect class="paper" x="0" y="0" width="1000" height="640"/>
+
+  <g stroke="#c9bfa9" stroke-width="1.4" fill="none" opacity="0.5">
+    <rect x="60" y="58" width="880" height="374"/>
+    <line x1="500" y1="58" x2="500" y2="432"/>
+  </g>
+
+  <!-- 一、穴 -->
+  <text class="glyph" x="170" y="300" font-size="168" text-anchor="middle">穴</text>
+  <text class="lab" x="170" y="360" text-anchor="middle">一 個 洞</text>
+
+  <text class="op" x="300" y="266" text-anchor="middle">+</text>
+
+  <!-- 二、躬 -->
+  <text class="glyph" x="420" y="300" font-size="150" text-anchor="middle">躬</text>
+  <text class="lab" x="420" y="360" text-anchor="middle">彎 著 身 子 的 人</text>
+
+  <text class="op" x="540" y="266" text-anchor="middle">=</text>
+
+  <!-- 三、窮 -->
+  <text class="glyph red" x="700" y="310" font-size="208" text-anchor="middle">窮</text>
+  <text class="lab" x="700" y="360" text-anchor="middle">古 字 · 窮</text>
+
+  <line x1="80" y1="440" x2="920" y2="440" stroke="#d8d2c4" stroke-width="1"/>
+
+  <text class="cap" x="500" y="496" text-anchor="middle">穴 下 藏 躬 ， 是 為 窮</text>
+  <text class="cap2" x="500" y="540" text-anchor="middle">窮 ＝ 走 到 洞 的 尽 头</text>
+  <text class="cap2" x="500" y="584" text-anchor="middle" font-size="19">今 简 作 「 穷 」 　 · 　 所 以 「 欲 穷 千 里 目 」 是 要 看 到 尽 头</text>
+</svg>
