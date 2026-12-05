@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="舟字字源图：一条小船">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .wave{fill:none;stroke:#8fb0b8;stroke-width:2.4;stroke-linecap:round}
+      .hull{fill:#efe8d8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">舟 · 一 条 小 船</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：一条小船，俯视偏斜 -->
+  <!-- 水 -->
+  <path class="wave" d="M150 352 C180 344 210 360 240 352 C270 344 300 360 330 352"/>
+  <path class="wave" d="M150 372 C180 364 210 380 240 372 C270 364 300 380 330 372"/>
+  <!-- 船体：两头尖，中间宽 -->
+  <path class="hull" d="M176 300 C210 328 286 328 320 300 C312 344 208 344 176 300 Z"/>
+  <!-- 舱 -->
+  <path class="hull" d="M222 300 L222 268 L278 268 L278 300"/>
+  <!-- 篷 -->
+  <path class="ink" d="M214 268 C240 246 262 246 286 268" stroke-width="3.4"/>
+  <!-- 桨 -->
+  <path class="ink" d="M300 290 L342 268" stroke-width="3.4"/>
+  <path class="ink" d="M342 268 L352 286" stroke-width="3.4"/>
+
+  <text class="lab" x="248" y="430" text-anchor="middle">两 头 尖 、 中 间 宽 ， 才 破 得 开 水</text>
+  <text class="lab" x="248" y="458" text-anchor="middle">上 面 一 个 篷 ， 一 支 桨 —— 一 条 船 齐 了</text>
+
+  <text class="red" x="430" y="330" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="740" y="352" font-size="190" text-anchor="middle">舟</text>
+  <text class="lab" x="740" y="410" text-anchor="middle">横 是 船 帮 ， 两 点 是 桨</text>
+
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">舟 是 象 形 字 ： 古 人 把 船 竖 起 来 看 ， 横 是 船 帮 ， 中 间 是 舱 ， 两 点 是 桨 。</text>
+  <text class="cap2" x="60" y="584">大 的 叫 「 船 」 ， 小 的 叫 「 舟 」 ； 后 来 都 用 「 船 」 ， 「 舟 」 只 留 在 偏 旁 里 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 李 白 乘 舟 将 欲 行 」： 船 已 经 在 水 上 ， 桨 还 没 划 —— 全 诗 就 停 在 这 一 刻 ，</text>
+  <text class="cap2" x="60" y="680">等 一 声 从 岸 上 来 的 歌 。 这 一 秒 的 静 ， 是 后 面 三 句 全 部 的 起 点 。</text>
+</svg>
