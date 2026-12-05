@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="泪字字源图：目与水">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">泪 · 眼 里 出 来 的 水</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <!-- 目 -->
+  <path class="bronze" d="M206 232 L294 232 L294 316 L206 316 Z"/>
+  <line x1="206" y1="260" x2="294" y2="260" stroke="#1f2328" stroke-width="4"/>
+  <line x1="206" y1="288" x2="294" y2="288" stroke="#1f2328" stroke-width="4"/>
+  <line x1="250" y1="232" x2="250" y2="316" stroke="#1f2328" stroke-width="3" opacity="0.5"/>
+  <!-- 水 -->
+  <g fill="#1f2328"><circle cx="168" cy="250" r="7"/><circle cx="156" cy="284" r="7"/><circle cx="168" cy="318" r="7"/></g>
+  <!-- 泪滴 -->
+  <path d="M330 250 C344 274 350 288 336 300 C322 288 326 274 330 250 Z" fill="#9b2d20" opacity="0.85"/>
+  <path d="M352 320 C364 340 368 352 356 362 C344 352 348 340 352 320 Z" fill="#9b2d20" opacity="0.6"/>
+  <text class="lab" x="250" y="440" text-anchor="middle">眼睛里出来的水</text>
+  <text class="lab" x="250" y="468" text-anchor="middle">古人写泪，只写水与目</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">泪</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">氵 ＋ 目（眼）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">泪 是 会 意 字 ： 一 边 是 水 ， 一 边 是 目 （ 眼 睛 ） 。 眼 里 出 来 的 水 ， 就 是 泪 。</text>
+  <text class="cap2" x="60" y="584">古 字 也 作 「 淚 」 ， 简 化 后 只 留 水 与 目 ， 更 直 白 。</text>
+  <text class="cap2" x="60" y="644">「 双 袖 龙 钟 泪 不 干 」 ： 泪 湿 了 袖 子 ， 擦 了 又 流 。</text>
+  <text class="cap2" x="60" y="680">「 龙 钟 」 是 泪 湿 淋 漓 貌 ， 不 是 老 态 龙 钟 。</text>
+</svg>

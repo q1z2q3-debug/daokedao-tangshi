@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="关字字源图：门与门闩">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">关 · 一 根 闩 横 在 门 上</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <!-- 门框 -->
+  <path class="ink" d="M196 180 L196 380 M304 180 L304 380" stroke-width="7"/>
+  <path class="ink" d="M180 180 L320 180" stroke-width="7"/>
+  <path class="ink" d="M180 380 L320 380" stroke-width="7"/>
+  <!-- 双扇门 -->
+  <path class="bronze" d="M204 192 L248 192 L248 368 L204 368 Z"/>
+  <path class="bronze" d="M252 192 L296 192 L296 368 L252 368 Z"/>
+  <!-- 门闩 -->
+  <path class="ink" d="M186 300 L314 300" stroke="#9b2d20" stroke-width="8"/>
+  <circle cx="250" cy="300" r="6" fill="#9b2d20"/>
+  <text class="lab" x="250" y="440" text-anchor="middle">两扇门，一根闩</text>
+  <text class="lab" x="250" y="468" text-anchor="middle">闩上，就过不去了</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">关</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">關：門 ＋ 门闩</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">关 的 古 字 是 「 關 」 ： 外 面 是 門 ， 里 面 是 一 根 横 闩 —— 门 一 闩 ， 就 关 上 了 。</text>
+  <text class="cap2" x="60" y="584">所 以 「 关 」 本 义 是 门 闩 、 关 口 。 玉 门 关 就 是 玉 门 这 道 关 口 ： 出 去 ， 是 另 一 个 世 界 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 春 风 不 度 玉 门 关 」 ： 春 风 到 了 关 前 就 停 下 ， 过 不 去 。 一 个 「 度 」 字 ， 风 像 人 一 样 走 到 门 口 。</text>
+  <text class="cap2" x="60" y="680">这 一 课 是 全 卷 第 三 十 课 的 收 口 ： 从 春 晓 的 一 个 早 晨 ， 走 到 玉 门 关 的 一 阵 风 。</text>
+</svg>
