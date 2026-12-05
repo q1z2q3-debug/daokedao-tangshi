@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="禾字字源图：一棵垂着穗的谷子">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .dash{fill:none;stroke:#a89e8c;stroke-width:2;stroke-dasharray:7 5}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">禾 · 一 棵 垂 着 穗 的 谷 子</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：禾的骨形（笔画即物象） -->
+  <!-- 竖：秆，一直通到穗根 -->
+  <path class="ink" d="M240 176 L240 386" stroke-width="6"/>
+  <!-- 上撇：穗压弯了头，从秆顶垂下 -->
+  <path class="ink" d="M240 176 C216 180 202 198 198 220" stroke-width="6"/>
+  <!-- 穗粒：沿上撇下滑的四粒 -->
+  <g stroke="#8d8578" stroke-width="3" stroke-linecap="round">
+    <line x1="232" y1="184" x2="222" y2="196"/>
+    <line x1="222" y1="192" x2="212" y2="204"/>
+    <line x1="212" y1="202" x2="203" y2="214"/>
+    <line x1="203" y1="214" x2="196" y2="226"/>
+  </g>
+  <!-- 横：穗下的一片叶 -->
+  <path class="ink" d="M186 268 L294 268" stroke-width="6"/>
+  <!-- 撇捺：地下的根，往两边扎 -->
+  <path class="ink" d="M240 300 C230 326 212 352 190 376" stroke-width="6"/>
+  <path class="ink" d="M240 300 C250 326 268 352 290 376" stroke-width="6"/>
+
+  <text class="lab" x="240" y="448" text-anchor="middle">上 面 一 笔 ＝ 垂 下 来 的 穗</text>
+  <text class="lab" x="240" y="478" text-anchor="middle">横 是 叶 ， 竖 是 秆 ， 下 分 两 笔 是 根</text>
+
+  <text class="red" x="430" y="330" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="740" y="352" font-size="190" text-anchor="middle">禾</text>
+  <text class="lab" x="740" y="410" text-anchor="middle">张 着 的 穗 压 弯 了 ， 就 是 一 撇</text>
+
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">禾 本 来 就 是 一 幅 画 ： 一 棵 谷 子 ， 穗 太 重 ， 头 垂 下 来 了 。</text>
+  <text class="cap2" x="60" y="584">凡 是 长 在 地 里 、 结 籽 的 粮 食 ， 都 从 禾 ： 稻 、 穗 、 秋 、 香 、 种 。</text>
+  <text class="cap2" x="60" y="644">诗 里 说 「 锄 禾 日 当 午 」——锄 的 不 是 草 ， 是 禾 苗 边 上 的 草 ；</text>
+  <text class="cap2" x="60" y="680">人 弯 着 腰 ， 禾 也 弯 着 腰 ， 一 样 的 姿 势 ， 一 样 的 不 轻 松 。</text>
+</svg>
