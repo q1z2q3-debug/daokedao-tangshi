@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="压字字源图：重物从上压住">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">压 · 从 上 往 下 按</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <!-- 重物 -->
+  <path class="bronze" d="M196 214 L304 214 L316 286 L184 286 Z"/>
+  <path class="ink" d="M184 286 L316 286" stroke-width="5"/>
+  <!-- 下压箭头 -->
+  <g stroke="#9b2d20" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M250 300 L250 346"/><path d="M236 332 L250 348 L264 332"/>
+  </g>
+  <!-- 枝与花 -->
+  <path class="ink" d="M170 400 C220 380 280 382 330 366" stroke-width="5"/>
+  <g fill="#d9a3a6" stroke="#9b2d20" stroke-width="2">
+    <circle cx="196" cy="386" r="12"/><circle cx="236" cy="378" r="12"/><circle cx="276" cy="370" r="12"/><circle cx="312" cy="362" r="12"/>
+  </g>
+  <path class="ink" d="M170 400 C176 424 190 442 206 444" stroke-width="4"/>
+  <text class="lab" x="250" y="466" text-anchor="middle">重 的 东 西 从 上 往 下 按</text>
+  <text class="lab" x="250" y="496" text-anchor="middle">枝 就 被 按 低 了</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">压</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">壓：厭 ＋ 土</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">压 的 古 字 是 「 壓 」 ： 厭 表 声 ， 土 说 它 与 地 有 关 ， 本 义 是 从 上 往 下 按 。</text>
+  <text class="cap2" x="60" y="584">诗 里 「 千 朵 万 朵 压 枝 低 」 ： 花 太 重 ， 压 弯 了 枝 。</text>
+  <text class="cap2" x="60" y="644">「 千 朵 万 朵 」 是 一 朵 一 朵 数 出 来 的 架 势 。</text>
+  <text class="cap2" x="60" y="680">数 量 用 到 极 处 ， 不 是 夸 张 ， 是 让 你 觉 得 沉 。</text>
+</svg>

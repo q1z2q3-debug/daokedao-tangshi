@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="尽字字源图：洗空了的器皿">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">尽 · 器 里 的 东 西 空 了</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <path class="bronze" d="M206 316 L294 316 L282 384 L218 384 Z"/>
+  <path class="ink" d="M196 316 L304 316" stroke-width="6"/>
+  <path class="ink" d="M218 384 L212 400 M282 384 L288 400" stroke-width="5"/>
+  <!-- 手刷 -->
+  <line x1="250" y1="190" x2="250" y2="300" stroke="#1f2328" stroke-width="6"/>
+  <path class="ink" d="M232 300 L268 300 L262 316 L238 316 Z" stroke-width="4"/>
+  <path class="ink" d="M226 200 L274 200" stroke-width="8"/>
+  <!-- 滴水 -->
+  <g fill="#9b2d20"><circle cx="330" cy="330" r="5"/><circle cx="342" cy="352" r="4"/><circle cx="330" cy="372" r="3"/></g>
+  <text class="lab" x="250" y="440" text-anchor="middle">洗过的器皿，里面空了</text>
+  <text class="lab" x="250" y="468" text-anchor="middle">空了，也就"完"了</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">尽</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">盡：皿 ＋ 火（手刷）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">尽 的 古 字 是 「 盡 」 ： 下 面 是 皿 ， 上 面 是 手 拿 着 刷 子 在 洗 。</text>
+  <text class="cap2" x="60" y="584">洗 完 了 ， 器 里 空 了 —— 所 以 「 尽 」 本 义 是 「 空 」 ， 引 申 为 完 、 没 有 了 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 孤 帆 远 影 碧 空 尽 」 ： 帆 影 小 ， 最 后 空 了 。</text>
+  <text class="cap2" x="60" y="680">「 唯 见 长 江 天 际 流 」 ： 人 没 了 ， 只 剩 水 。</text>
+</svg>

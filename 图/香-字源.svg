@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="香字字源图：谷穗与口中的甘味">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">香 · 一 穗 谷 子 的 味</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <!-- 禾穗 -->
+  <line x1="250" y1="360" x2="250" y2="200" stroke="#1f2328" stroke-width="5"/>
+  <g class="ink" stroke-width="3">
+    <path d="M250 210 l -18 -14"/><path d="M250 210 l 18 -14"/>
+    <path d="M250 240 l -20 -16"/><path d="M250 240 l 20 -16"/>
+    <path d="M250 270 l -20 -16"/><path d="M250 270 l 20 -16"/>
+    <path d="M250 300 l -18 -14"/><path d="M250 300 l 18 -14"/>
+  </g>
+  <g fill="#c9a227"><ellipse cx="232" cy="196" rx="5" ry="7"/><ellipse cx="268" cy="196" rx="5" ry="7"/><ellipse cx="230" cy="224" rx="5" ry="7"/><ellipse cx="270" cy="224" rx="5" ry="7"/></g>
+  <!-- 香气 -->
+  <g stroke="#9b2d20" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M330 300 q 14 -18 0 -36 q -14 -18 0 -34"/>
+    <path d="M356 306 q 14 -18 0 -36 q -14 -18 0 -34"/>
+  </g>
+  <!-- 甘：口中含物 -->
+  <path class="bronze" d="M206 400 C206 386 294 386 294 400 L294 446 C294 460 206 460 206 446 Z"/>
+  <line x1="250" y1="404" x2="250" y2="442" stroke="#1f2328" stroke-width="4"/>
+  <text class="lab" x="250" y="500" text-anchor="middle">新谷的味，先到鼻子</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">香</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">黍（谷）＋ 甘（味）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">香 是 会 意 字 ： 上 面 是 黍 ， 一 穗 谷 子 ； 下 面 是 甘 ， 嘴 里 尝 到 的 甜 。</text>
+  <text class="cap2" x="60" y="584">谷 子 熟 了 有 香 味 ， 古 人 用 它 祭 神 —— 所 以 「 香 」 最 早 说 的 是 粮 食 的 味 ， 不 是 花 的 味 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 春 风 花 草 香 」 ： 五 个 字 里 前 四 个 都 是 看 得 见 的 ， 只 有 最 后 一 个 字 是 闻 到 的 。</text>
+  <text class="cap2" x="60" y="680">这 一 个 字 ， 把 整 幅 画 从 「 看 」 变 成 了 「 在 里 面 」 。 全 卷 第 一 次 用 「 鼻 」 。</text>
+</svg>
