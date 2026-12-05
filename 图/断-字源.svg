@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="断字字源图：丝被斧子切断">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">断 · 一 束 丝 被 一 下 切 开</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <!-- 一束丝 -->
+  <path class="ink" d="M196 196 C214 260 196 320 214 384" stroke-width="4"/>
+  <path class="ink" d="M226 190 C244 260 226 320 244 384" stroke-width="4"/>
+  <path class="ink" d="M256 196 C274 260 256 320 274 384" stroke-width="4"/>
+  <path class="ink" d="M286 190 C304 260 286 320 304 384" stroke-width="4"/>
+  <!-- 断口 -->
+  <path class="ink" d="M186 290 L314 290" stroke="#9b2d20" stroke-width="5" stroke-dasharray="12 8"/>
+  <!-- 斧 -->
+  <path class="ink" d="M330 250 L372 214" stroke-width="8"/>
+  <path d="M330 250 L318 232 L350 210 Z" fill="#e6ddc8" stroke="#1f2328" stroke-width="4"/>
+  <text class="lab" x="250" y="440" text-anchor="middle">丝被斧子一下两断</text>
+  <text class="lab" x="250" y="468" text-anchor="middle">断得干净，不拖丝</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">断</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">斷：丝 ＋ 斤（斧）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">「 斷 」 ： 左 是 一 束 丝 被 切 开 ， 右 是 斤 ， 斧 头 。</text>
+  <text class="cap2" x="60" y="584">本 义 是 「 一 下 切 开 」 ， 干 净 ， 不 拖 丝 。</text>
+  <text class="cap2" x="60" y="644">「 天 门 中 断 楚 江 开 」 ： 山 被 江 一 下 劈 开 。</text>
+  <text class="cap2" x="60" y="680">断 口 两 边 ， 就 是 天 门 。</text>
+</svg>

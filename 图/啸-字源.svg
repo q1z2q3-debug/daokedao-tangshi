@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="啸字字源图：撮口长声">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">啸 · 撮 起 嘴 ， 长 长 一 声</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <!-- 口 -->
+  <path class="bronze" d="M198 268 C198 236 302 236 302 268 C302 316 198 316 198 268 Z"/>
+  <path class="ink" d="M198 276 C230 292 270 292 302 276" stroke-width="3"/>
+  <!-- 声 -->
+  <g stroke="#9b2d20" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M330 250 q 18 18 0 36"/>
+    <path d="M352 236 q 30 32 0 64"/>
+    <path d="M374 222 q 44 46 0 92"/>
+  </g>
+  <text class="lab" x="250" y="440" text-anchor="middle">撮起嘴唇，长长地发一声</text>
+  <text class="lab" x="250" y="468" text-anchor="middle">声出去，人不吵</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">啸</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">口 ＋ 肃（声）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">啸 是 形 声 字 ： 口 说 用 嘴 ， 肃 表 声 。</text>
+  <text class="cap2" x="60" y="584">本 义 是 撮 起 嘴 唇 ， 发 一 声 长 而 清 的 音 。</text>
+  <text class="cap2" x="60" y="644">不 是 喊 ， 是 一 个 人 把 胸 里 的 气 放 出 去 。</text>
+  <text class="cap2" x="60" y="680">0 2 0 的 钟 声 是 别 人 给 的 ， 这 一 声 是 自 己 发 的 。</text>
+</svg>

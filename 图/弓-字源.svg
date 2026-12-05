@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="弓字字源图：一张弯弓搭箭">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">弓 · 一 张 弯 着 的 弓</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <!-- 弓 -->
+  <path class="ink" d="M206 170 C284 300 284 400 206 530" stroke-width="7"/>
+  <line x1="206" y1="170" x2="206" y2="530" stroke="#1f2328" stroke-width="3"/>
+  <!-- 弦上搭箭 -->
+  <line x1="120" y1="350" x2="320" y2="350" stroke="#1f2328" stroke-width="4"/>
+  <path d="M320 350 l -18 -8 l 0 16 Z" fill="#1f2328"/>
+  <path d="M120 350 l 14 -8 M120 350 l 14 8" class="ink" stroke-width="4"/>
+  <text class="lab" x="250" y="440" text-anchor="middle">弯的是弓背，直的是弦</text>
+  <text class="lab" x="250" y="468" text-anchor="middle">弓不弯，箭就射不出去</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">弓</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">象形：弓背一弯，弓弦一竖</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">弓 是 象 形 字 ： 左 一 弯 是 弓 背 ， 右 一 竖 是 弦 。</text>
+  <text class="cap2" x="60" y="584">弓 越 弯 ， 箭 越 远 —— 弯 是 力 气 攒 着 的 样 子 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 大 雪 满 弓 刀 」： 弓 上 积 雪 ， 人 没 动 。</text>
+  <text class="cap2" x="60" y="680">一 个 「 满 」 字 ， 不 写 冷 ， 冷 自 己 来 了 。</text>
+</svg>

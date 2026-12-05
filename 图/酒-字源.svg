@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="酒字字源图：酒坛与水">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">酒 · 坛 里 的 水 能 醉 人</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <!-- 酉：酒坛 -->
+  <path class="bronze" d="M212 240 C212 226 288 226 288 240 L288 258 C310 276 306 330 296 352 C290 372 210 372 204 352 C194 330 190 276 212 258 Z"/>
+  <line x1="206" y1="240" x2="294" y2="240" stroke="#1f2328" stroke-width="5"/>
+  <path class="ink" d="M228 240 L228 218 M272 240 L272 218" stroke-width="4"/>
+  <path class="ink" d="M222 300 L278 300" stroke-width="2" opacity="0.4"/>
+  <!-- 氵 -->
+  <g fill="#1f2328"><circle cx="150" cy="262" r="7"/><circle cx="140" cy="300" r="7"/><circle cx="150" cy="338" r="7"/></g>
+  <text class="lab" x="250" y="440" text-anchor="middle">坛里装着能醉人的水</text>
+  <text class="lab" x="250" y="468" text-anchor="middle">倒出来，话就多了</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">酒</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">氵 ＋ 酉（酒坛）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">酉 是 酒 坛 ， 三 点 水 说 它 是 液 体 。</text>
+  <text class="cap2" x="60" y="584">酉 后 来 借 去 记 时 辰 ， 于 是 加 水 造 出 「 酒 」 。</text>
+  <text class="cap2" x="60" y="644">「 劝 君 更 尽 一 杯 酒 」 ： 是 劝 ， 不 是 灌 。</text>
+  <text class="cap2" x="60" y="680">再 来 一 杯 ， 就 是 舍 不 得 他 走 。</text>
+</svg>
