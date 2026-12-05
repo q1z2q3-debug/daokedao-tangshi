@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="寒字字源图：屋下人蜷在草里，脚下结冰">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">寒 · 屋 里 的 人 ， 脚 下 的 冰</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：宀 下有蜷着的人，脚下冰 -->
+  <path class="ink" d="M108 262 L230 196 L352 262"/>
+  <path class="ink" d="M108 262 L100 288"/>
+  <path class="ink" d="M352 262 L360 288"/>
+  <circle cx="230" cy="184" r="4.5" fill="#1f2328"/>
+  <!-- 草：屋下的一层草 -->
+  <g class="ink" stroke-width="3">
+    <path d="M204 282 C 208 272, 210 266, 210 260"/>
+    <path d="M222 282 C 223 272, 223 266, 223 258"/>
+    <path d="M240 282 C 241 272, 241 266, 241 258"/>
+    <path d="M258 282 C 262 272, 264 266, 264 260"/>
+  </g>
+  <!-- 人：跪坐，缩着 -->
+  <circle class="ink" cx="230" cy="316" r="12"/>
+  <path class="ink" d="M230 329 L230 350"/>
+  <path class="ink" d="M230 350 C 218 352, 212 356, 212 361"/>
+  <path class="ink" d="M230 350 C 242 352, 248 356, 248 361"/>
+  <!-- 冰：脚下两道 -->
+  <g stroke="#4a7a96" stroke-width="4" stroke-linecap="round">
+    <path d="M196 392 L196 406"/>
+    <path d="M214 392 L214 406"/>
+  </g>
+  <text class="lab" x="230" y="446" text-anchor="middle">屋 下 铺 草 ， 草 上 有 人</text>
+  <text class="lab" x="230" y="474" text-anchor="middle">脚 下 结 冰 —— 冷 到 骨 头</text>
+
+  <text class="red" x="430" y="330" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="740" y="356" font-size="190" text-anchor="middle">寒</text>
+  <text class="lab" x="740" y="410" text-anchor="middle">宀 ＋ 人 ＋ 草 ＋ 冫</text>
+
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">屋 下 铺 一 层 草 ， 人 跪 坐 其 上 ， 脚 底 又 是 冰 —— 这 就 是 寒 。</text>
+  <text class="cap2" x="60" y="584">它 不 是 「 天 气 数 字 低 」 ， 是 一 个 人 的 姿 势 ： 越 冷 ， 人 越 小 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 天 寒 白 屋 贫 」 —— 寒 与 贫 是 一 件 事 ： 屋 里 没 有 火 ， 也 没 有 多 余 的 东 西 。</text>
+  <text class="cap2" x="60" y="680">可 就 在 这 样 一 间 屋 里 ， 柴 门 后 面 的 狗 叫 了 —— 有 人 冒 雪 回 来 了 。</text>
+</svg>
