@@ -72,10 +72,12 @@ def build(title, lesson, phrases, out, bg="#f7f4ec", embed=False, hint="红 线 
         o.append(f'<line x1="{GX0}" y1="{gt}" x2="{GX0}" y2="{gb}" stroke="{GREY}" stroke-width="1.2"/>')
         o.append(f'<line x1="{GX1}" y1="{gt}" x2="{GX1}" y2="{gb}" stroke="{GREY}" stroke-width="1.2"/>')
 
+        span = len(row)
+        slot = (GX1 - GX0) / float(max(span, 5))
+        off = (GX1 - GX0 - slot * span) / 2.0
+        box = min(128.0, slot * 0.92)
         for i, (ch, py, tone) in enumerate(row):
-            span = len(row)
-            off = (5 - span) * SLOT / 2 if span < 5 else 0
-            cx = GX0 + off + SLOT * i + SLOT / 2
+            cx = GX0 + off + slot * i + slot / 2
             ln = LEN_PING if tone in PING else LEN_ZE
             x0 = cx - ln / 2
             pts = [(x0 + t * ln, gb - (v - 1) * LV_H) for t, v in TONE[tone]]
@@ -88,11 +90,11 @@ def build(title, lesson, phrases, out, bg="#f7f4ec", embed=False, hint="红 线 
             o.append(f'<text x="{cx}" y="{base+148}" font-size="21" fill="#4a4f57" '
                      f'text-anchor="middle" font-family=\'{PYF}\'>{py}</text>')
             # 田字格
-            bx, by = cx - 64, base + 166
-            o.append(f'<rect x="{bx}" y="{by}" width="128" height="128" fill="none" stroke="#c4baa6" stroke-width="1.2"/>')
-            o.append(f'<line x1="{cx}" y1="{by+3}" x2="{cx}" y2="{by+125}" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>')
-            o.append(f'<line x1="{bx+3}" y1="{by+64}" x2="{bx+125}" y2="{by+64}" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>')
-            o.append(_t(cx, by + 97, ch, 76, ls=0))
+            bx, by = cx - box / 2, base + 166
+            o.append(f'<rect x="{bx:.1f}" y="{by:.1f}" width="{box:.1f}" height="{box:.1f}" fill="none" stroke="#c4baa6" stroke-width="1.2"/>')
+            o.append(f'<line x1="{cx}" y1="{by+3:.1f}" x2="{cx}" y2="{by+box-3:.1f}" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>')
+            o.append(f'<line x1="{bx+3:.1f}" y1="{by+box/2:.1f}" x2="{bx+box-3:.1f}" y2="{by+box/2:.1f}" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>')
+            o.append(_t(cx, by + box * 0.76, ch, min(76.0, box * 0.6), ls=0))
 
     # 图例：2×2
     ly = top + ROW_H * n + 26

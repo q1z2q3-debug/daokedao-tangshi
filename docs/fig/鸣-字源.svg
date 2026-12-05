@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="鸣字字源图：张着嘴的鸟">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .body{fill:#efe8d8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .dash{fill:none;stroke:#a89e8c;stroke-width:2;stroke-dasharray:7 5}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">鸣 · 鸟 张 开 了 嘴</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：一只张着嘴叫的鸟 -->
+  <line class="dash" x1="150" y1="392" x2="370" y2="392"/>
+  <text class="lab" x="382" y="398" text-anchor="start">枝</text>
+  <!-- 尾：一片张开的羽 -->
+  <path class="body" d="M296 290 L358 266 L350 300 L362 326 L296 322 Z"/>
+  <!-- 身 -->
+  <path class="body" d="M302 312 C302 282 276 268 248 268 C214 268 192 290 192 314 C192 338 216 356 250 356 C284 356 302 338 302 312 Z"/>
+  <!-- 颈与头 -->
+  <path class="body" d="M232 276 C222 262 214 254 214 244 C214 228 228 216 244 216 C260 216 272 228 272 242 C272 258 256 268 248 276 Z"/>
+  <circle cx="228" cy="238" r="3.2" fill="#1f2328"/>
+  <!-- 张开的喙 -->
+  <path class="ink" d="M212 232 L174 220"/>
+  <path class="ink" d="M212 246 L174 256"/>
+  <!-- 声：自喙尖散出的三道 -->
+  <g stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" fill="none">
+    <path d="M162 210 L150 196"/>
+    <path d="M156 234 L136 232"/>
+    <path d="M162 264 L148 278"/>
+  </g>
+  <!-- 腿 -->
+  <path class="ink" d="M250 356 L246 386"/>
+  <path class="ink" d="M282 356 L286 386"/>
+
+  <text class="lab" x="248" y="446" text-anchor="middle">鸟 张 开 嘴 ， 声 音 就 出 来 了</text>
+  <text class="lab" x="248" y="474" text-anchor="middle">所 以 「 鸣 」 是 一 半 嘴 、 一 半 鸟</text>
+
+  <text class="red" x="430" y="330" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="740" y="352" font-size="190" text-anchor="middle">鸣</text>
+  <text class="lab" x="740" y="410" text-anchor="middle">口 ＋ 鸟 —— 嘴 加 鸟 ， 就 是 叫</text>
+
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">「 鸣 」 不 是 动 作 ， 是 声 音 ： 鸟 在 叫 ， 人 听 见 了 ， 才 有 这 个 字 。</text>
+  <text class="cap2" x="60" y="584">写 它 时 嘴 要 张 开 些 —— 两 个 口 ， 一 个 是 鸟 的 ， 一 个 是 耳 朵 。</text>
+  <text class="cap2" x="60" y="644">「 两 个 黄 鹂 鸣 翠 柳 」 ： 两 只 一 叫 ， 一 个 春 天 就 有 了 声 音 。</text>
+  <text class="cap2" x="60" y="680">啼 、 叫 、 唱 、 吟 ， 都 出 自 嘴 里 ， 古 人 却 分 得 很 细 。</text>
+</svg>
