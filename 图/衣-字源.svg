@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="衣字字源图：一件上衣，有领有袖有襟">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .cloth{fill:#efe8d8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+      .lead{fill:none;stroke:#9b2d20;stroke-width:1.4;stroke-dasharray:5 4}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">衣 · 一 件 上 衣</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：一件摊开的上衣 -->
+  <path class="cloth" d="M176 214 L212 200 L248 232 L288 200 L324 214 L346 288 L306 300 L306 402 L194 402 L194 300 L154 288 Z"/>
+  <!-- 领口 -->
+  <path class="ink" d="M212 200 L248 232 L288 200" stroke-width="3.4"/>
+  <!-- 中缝（襟） -->
+  <path class="ink" d="M248 232 L248 402" stroke-width="2" opacity="0.5"/>
+  <!-- 标注 -->
+  <path class="lead" d="M248 216 L370 176"/>
+  <text class="lab" x="378" y="180" text-anchor="start">领</text>
+  <path class="lead" d="M330 250 L370 250"/>
+  <text class="lab" x="378" y="256" text-anchor="start">袖</text>
+  <path class="lead" d="M248 372 L370 360"/>
+  <text class="lab" x="378" y="366" text-anchor="start">襟</text>
+
+  <text class="lab" x="250" y="446" text-anchor="middle">上 面 是 领 ， 两 边 是 袖 ， 下 面 是 襟</text>
+  <text class="lab" x="250" y="474" text-anchor="middle">一 件 衣 服 ， 就 是 这 三 件 事</text>
+
+  <text class="red" x="430" y="330" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="740" y="352" font-size="190" text-anchor="middle">衣</text>
+  <text class="lab" x="740" y="410" text-anchor="middle">一 点 是 领 ， 一 横 是 肩 ， 撇 捺 是 襟</text>
+
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">衣 是 象 形 字 ： 古 人 把 一 件 上 衣 摊 平 了 画 下 来 ， 领 在 上 ， 袖 在 两 边 ， 襟 在 下 。</text>
+  <text class="cap2" x="60" y="584">凡 与 穿 戴 有 关 的 字 都 从 衣 ： 裳 、 袖 、 被 、 初 、 表 。 「 初 」 是 裁 衣 的 第 一 刀 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 慈 母 手 中 线 ， 游 子 身 上 衣 」： 线 在 手 里 ， 衣 在 身 上 ——</text>
+  <text class="cap2" x="60" y="680">一 件 衣 把 两 个 人 连 起 来 ， 这 就 是 全 诗 的 起 点 。</text>
+</svg>
