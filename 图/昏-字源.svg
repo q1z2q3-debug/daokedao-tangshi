@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="昏字字源图：太阳落到人底下">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">昏 · 太 阳 落 到 人 底 下</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：日在氏下 -->
+  <circle cx="240" cy="232" r="40" fill="#d9a45b" opacity="0.55"/>
+  <rect x="192" y="232" width="96" height="80" fill="#f7f4ec"/>
+  <line x1="150" y1="232" x2="330" y2="232" stroke="#a89e8c" stroke-width="2" stroke-dasharray="7 5"/>
+  <text class="lab" x="342" y="238" text-anchor="start">地平</text>
+  <!-- 人：屈身向下，日在人上 -->
+  <circle class="ink" cx="248" cy="288" r="14"/>
+  <path class="ink" d="M246 302 L238 342"/>
+  <path class="ink" d="M238 342 L208 380"/>
+  <path class="ink" d="M238 342 L270 382"/>
+  <path class="ink" d="M220 318 L258 312"/>
+  <text class="lab" x="240" y="432" text-anchor="middle">日 已 落 到 地 平 线 上</text>
+  <text class="lab" x="240" y="460" text-anchor="middle">人 低 头 站 着 —— 天 要 黑 了</text>
+
+  <text class="red" x="430" y="330" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="740" y="356" font-size="190" text-anchor="middle">昏</text>
+  <text class="lab" x="740" y="410" text-anchor="middle">日 ＋ 氏（氏是声）</text>
+
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">上 面 是 日 ， 下 面 是 「 氏 」—— 氏 是 人 弯 下 身 的 样 子 ， 日 落 人 下 ， 就 是 昏 。</text>
+  <text class="cap2" x="60" y="584">昏 不 是 「 黑 」 ， 是 「 刚 刚 开 始 黑 」 ： 光 还 在 ， 只 是 站 不 住 了 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 只 是 近 黄 昏 」—— 好 看 的 不 是 日 落 ， 是 日 落 前 那 一 会 儿 的 光 。</text>
+  <text class="cap2" x="60" y="680">李 商 隐 写 的 是 「 近 」 字 ： 还 没 有 落 ， 所 以 才 舍 不 得 。</text>
+</svg>
