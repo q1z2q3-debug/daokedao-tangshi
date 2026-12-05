@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="寻字字源图：张开两臂量物为寻，引申为寻找">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:21px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .limb{fill:none;stroke:#1f2328;stroke-width:5;stroke-linecap:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .dash{fill:none;stroke:#9b2d20;stroke-width:2.4;stroke-dasharray:8 7}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">寻 · 张 开 两 臂 ， 量 一 量</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：量臂示意 -->
+  <text class="lab" x="78" y="140">本 义 ： 伸 开 双 臂 量 长 短</text>
+  <circle cx="250" cy="252" r="32" fill="none" stroke="#1f2328" stroke-width="5"/>
+  <path class="limb" d="M250 284 L250 402 M250 322 L118 322 M250 322 L382 322 M250 402 L216 490 M250 402 L284 490"/>
+  <circle cx="118" cy="322" r="6" fill="#9b2d20"/>
+  <circle cx="382" cy="322" r="6" fill="#9b2d20"/>
+  <line class="thin" x1="118" y1="322" x2="118" y2="200"/>
+  <line class="thin" x1="382" y1="322" x2="382" y2="200"/>
+  <line class="dash" x1="118" y1="200" x2="382" y2="200"/>
+  <text class="lab" x="250" y="182" text-anchor="middle">八 尺 ＝ 一 寻</text>
+
+  <text class="cap2" x="78" y="536">两 臂 一 展 ， 刚 好 一 寻 。</text>
+  <text class="cap2" x="78" y="570">后 来 ， 量 不 着 的 东 西 ， 就 用 这 个 动 作 去 「 找 」。</text>
+
+  <!-- 右：字形 -->
+  <text class="glyph" x="672" y="318" font-size="170" text-anchor="middle">尋</text>
+  <text class="red" x="812" y="300" font-size="46" text-anchor="middle">→</text>
+  <text class="glyph" x="892" y="318" font-size="110" text-anchor="middle">寻</text>
+  <text class="cap2" x="672" y="366" text-anchor="middle">古 字</text>
+  <text class="cap2" x="892" y="366" text-anchor="middle">今 字</text>
+  <text class="cap2" x="672" y="400" text-anchor="middle">上 从 彐 ， 下 从 寸 ； 寸 是 手 ， 手 在 量</text>
+
+  <line class="thin" x1="60" y1="608" x2="940" y2="608"/>
+  <text class="cap2" x="60" y="644">《 说 文 》 ： 「 度 人 之 两 臂 为 寻 。 八 尺 曰 寻 。 」</text>
+  <text class="cap2" x="60" y="678">诗 题 叫 「 寻 隐 者 不 遇 」 —— 他 用 一 个 丈 量 的 动 作 ， 去 找 一 个 找 不 到 的 人 。</text>
+</svg>

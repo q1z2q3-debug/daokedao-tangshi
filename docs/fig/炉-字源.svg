@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="炉字字源图：屋下有火，是为炉">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">炉 · 屋 子 底 下 的 火</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：屋下有火 -->
+  <path class="ink" d="M110 250 L230 160 L350 250"/>
+  <path class="ink" d="M136 250 L136 380 L324 380 L324 250"/>
+  <line class="ink" x1="150" y1="352" x2="310" y2="352"/>
+  <g fill="none" stroke="#9b2d20" stroke-width="4" stroke-linecap="round">
+    <path d="M212 344 C 212 316, 226 308, 226 288 C 240 308, 254 316, 254 344"/>
+    <path d="M228 346 C 228 326, 236 320, 236 308 C 244 322, 250 326, 250 346"/>
+  </g>
+  <text class="lab" x="230" y="424" text-anchor="middle">屋 有 户 ， 火 在 其 下</text>
+
+  <text class="red" x="430" y="300" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="740" y="330" font-size="190" text-anchor="middle">炉</text>
+  <text class="lab" x="740" y="386" text-anchor="middle">火 ＋ 户（户是声）</text>
+
+  <line class="thin" x1="60" y1="470" x2="940" y2="470"/>
+  <text class="cap2" x="60" y="508">火 是 形 ， 户 是 声 —— 屋 子 底 下 生 一 炉 火 ， 这 就 是 炉 。</text>
+  <text class="cap2" x="60" y="544">繁 体 作 「 爐 」 ， 从 金 从 盧 ； 简 化 后 只 留 火 与 户 ， 反 而 更 像 一 间 屋 子 。</text>
+  <text class="cap2" x="60" y="606">诗 里 的 「 红 泥 小 火 炉 」 —— 不 是 大 灶 ， 是 一 只 泥 做 的 小 炉 子 ， 一 个 人 围 得 住 。</text>
+  <text class="cap2" x="60" y="642">他 问 的 也 不 是 「 来 不 来 」 ， 是 「 能 不 能 喝 一 杯 」—— 冷 天 里 ， 这 是 最 近 的 一 句 话 。</text>
+</svg>

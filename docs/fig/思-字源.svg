@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="思字字源图：囟上有心，是为思">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:21px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .op{fill:#9b2d20;font-family:"Noto Serif CJK SC",serif;font-size:56px}
+    </style>
+  </defs>
+  <rect class="paper" x="0" y="0" width="1000" height="640"/>
+  <g stroke="#c9bfa9" stroke-width="1.4" fill="none" opacity="0.55">
+    <rect x="60" y="70" width="880" height="360"/>
+    <line x1="500" y1="70" x2="500" y2="430"/>
+  </g>
+  <text class="glyph" x="170" y="300" font-size="160" text-anchor="middle">囟</text>
+  <text class="lab" x="170" y="362" text-anchor="middle">腦 門</text>
+  <text class="op" x="300" y="272" text-anchor="middle">+</text>
+  <text class="glyph" x="420" y="300" font-size="170" text-anchor="middle">心</text>
+  <text class="lab" x="420" y="362" text-anchor="middle">一 顆 心</text>
+  <text class="op" x="540" y="272" text-anchor="middle">=</text>
+  <text class="glyph red" x="700" y="312" font-size="210" text-anchor="middle">思</text>
+  <text class="lab" x="700" y="362" text-anchor="middle">今 字 · 思</text>
+  <line x1="80" y1="440" x2="920" y2="440" stroke="#d8d2c4" stroke-width="1"/>
+  <text class="cap" x="500" y="500" text-anchor="middle">囟 在 上 、 心 在 下 ， 是 為 思</text>
+  <text class="cap2" x="500" y="545" text-anchor="middle">思 ＝ 心 上 還 有 腦 ， 想 得 深</text>
+  <text class="cap2" x="500" y="592" text-anchor="middle" font-size="19">今 人 說 「 心 裡 想 」 　 · 　 古 人 知 道 ： 想 是 腦 與 心 合 用 的 事</text>
+</svg>
