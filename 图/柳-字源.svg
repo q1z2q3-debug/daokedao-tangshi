@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="柳字字源图：垂下来的柳枝">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .dash{fill:none;stroke:#a89e8c;stroke-width:2;stroke-dasharray:7 5}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">柳 · 千 万 条 垂 下 来</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：一株垂柳 -->
+  <line class="dash" x1="140" y1="400" x2="360" y2="400"/>
+  <text class="lab" x="372" y="406" text-anchor="start">地</text>
+  <!-- 一根柳条：自右上垂下，叶片细长 -->
+  <g fill="none" stroke="#4f6f42" stroke-width="3" stroke-linecap="round">
+    <path d="M300 176 C268 200 236 250 216 306 C206 336 200 362 196 384"/>
+    <path d="M300 176 C286 214 268 262 246 306 C236 330 226 356 220 380" stroke-width="2.2" opacity="0.75"/>
+    <path d="M300 176 C318 214 326 262 320 310 C316 340 308 364 302 382" stroke-width="2.2" opacity="0.75"/>
+  </g>
+  <!-- 叶：细长下垂，沿枝两侧斜出 -->
+  <g>
+    <path d="M288 206 Q 279 217 278 232 Q 287 222 288 206 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M272 226 Q 263 237 262 252 Q 271 242 272 226 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M256 250 Q 247 261 246 276 Q 255 266 256 250 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M242 276 Q 233 287 232 302 Q 241 292 242 276 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M230 304 Q 221 315 220 330 Q 229 320 230 304 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M220 330 Q 211 341 210 356 Q 219 346 220 330 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M212 354 Q 203 365 202 380 Q 211 370 212 354 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M292 224 Q 301 235 302 250 Q 293 240 292 224 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M282 250 Q 291 261 292 276 Q 283 266 282 250 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M272 278 Q 281 289 282 304 Q 273 294 272 278 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M262 304 Q 271 315 272 330 Q 263 320 262 304 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M252 330 Q 261 341 262 356 Q 253 346 252 330 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+    <path d="M244 354 Q 253 365 254 380 Q 245 370 244 354 Z" fill="#8fa24e" stroke="#4f6f42" stroke-width="0.9"/>
+  </g>
+
+  <text class="lab" x="248" y="446" text-anchor="middle">一 根 柳 条 垂 下 ， 叶 子 又 细 又 长</text>
+  <text class="lab" x="248" y="474" text-anchor="middle">万 条 这 样 垂 着 ， 就 是 绿 丝 带</text>
+
+  <text class="red" x="430" y="330" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="740" y="352" font-size="190" text-anchor="middle">柳</text>
+  <text class="lab" x="740" y="410" text-anchor="middle">木 ＋ 卯（卯是声）</text>
+
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">柳 是 形 声 字 ： 左 「 木 」 说 它 是 树 ， 右 「 卯 」 只 管 声 音 。</text>
+  <text class="cap2" x="60" y="584">卯 的 古 形 像 两 股 对 开 ， 恰 好 也 像 柳 枝 两 两 下 垂 —— 记 它 可 以 借 这 个 形 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 万 条 垂 下 绿 丝 绦 」： 绦 是 丝 带 。 柳 枝 在 风 里 就 是 一 挂 挂 绿 丝 带 。</text>
+  <text class="cap2" x="60" y="680">下 一 句 问 「 谁 裁 出 」——丝 带 是 剪 出 来 的 ， 柳 叶 也 是 ， 裁 它 的 是 二 月 的 风 。</text>
+</svg>
