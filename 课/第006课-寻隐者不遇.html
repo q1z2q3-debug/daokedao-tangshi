@@ -105,7 +105,7 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);
 <section class="v-kid kid">
   <div class="kk">儿 童 版</div>
   <div class="poem scorebox">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1794" width="1000" height="1794" role="img" aria-label="寻隐者不遇 拼音声调线谱 田字格">
+<svg class="tonefig" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1794" width="1000" height="1794" role="img" aria-label="寻隐者不遇 拼音声调线谱 田字格">
 <rect width="1000" height="1794" fill="#f7f4ec"/>
 <text x="500.0" y="30" font-size="15" fill="#5b5f66" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">红 线 是 声 调 的 走 向 ： 高 处 起 声 ， 低 处 落 声 ； 线 长 音 长 ， 平 声 长 、 仄 声 短</text>
 <line x1="70" y1="44" x2="930" y2="44" stroke="#b9b0a0" stroke-width="1"/>
@@ -337,6 +337,7 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);
 <text x="70" y="1766" font-size="15" fill="#5b5f66" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="1">润 泽 说 · 道 可 道 之 唐 诗 · 第 〇〇六 课 · 寻隐者不遇</text>
 <text x="930" y="1766" font-size="15" fill="#5b5f66" text-anchor="end" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="1">拼 音 声 调 线 谱 · 五 度 标 记 法</text>
 </svg>
+<div class="biglink"><a href="fig/寻隐者不遇-声调线谱.svg" target="_blank" rel="noopener">全句一张 ↗</a></div>
 <div class="audiorow"><audio controls preload="none" src="#"></audio><div class="audlab">跟 读 · 配 底 乐</div></div><div class="audiorow"><audio controls preload="none" src="#"></audio><div class="audlab">吟 诵 示 范 · 一 字 拖 长</div></div>
   </div>
 
@@ -416,7 +417,7 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);
   <p>"寻"字最值得讲。孩子都做过这个动作：张开两臂说"这么大"。古人把这个动作定成八尺，叫做一寻。可这首诗里的"寻"，量的不是布，是一个人——量不到，所以说"不遇"。一个字里藏着一个动作，一个动作里藏着一次落空。</p>
   </div>
   <figure class="fig">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="寻字字源图：张开两臂量物为寻，引申为寻找">
+<svg class="svgfig" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="寻字字源图：张开两臂量物为寻，引申为寻找">
   <defs>
     <style>
       .paper{fill:#f7f4ec}
@@ -428,7 +429,16 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);
       .limb{fill:none;stroke:#1f2328;stroke-width:5;stroke-linecap:round}
       .thin{fill:none;stroke:#a89e8c;stroke-width:2}
       .dash{fill:none;stroke:#9b2d20;stroke-width:2.4;stroke-dasharray:8 7}
-    </style>
+    
+.scorebox > svg, .fig > svg{display:block;width:100%;height:auto;max-width:900px;margin:0 auto}
+.biglink{margin:10px 0 2px;text-align:right;font-size:12.5px}
+.biglink a{color:#8a6b3f;text-decoration:none;border-bottom:1px solid #d8cdba;padding-bottom:1px}
+@media (max-width:560px){.scorebox > svg, .fig > svg{max-width:100%}}
+
+@media (max-width:820px){.wrap2{grid-template-columns:1fr!important}.kid,.par{min-width:0}.poem,.scorebox{min-width:0;overflow-x:auto}}
+
+@media (max-width:560px){.page{padding:18px 10px 60px}.kid,.par{padding:14px 10px!important}.par table{width:100%;table-layout:fixed;font-size:12.5px}.par th,.par td{padding:6px 5px;word-break:break-word;line-height:1.55}.par th:nth-child(1),.par td:nth-child(1){width:16%}.par th:nth-child(2),.par td:nth-child(2){width:32%}.tabs button{font-size:15px;padding:8px 6px}h1{font-size:30px}.biglink::before{content:"手机上可看大图 · ";color:#8a7a5f}}
+</style>
   </defs>
   <rect class="paper" width="1000" height="700"/>
 
