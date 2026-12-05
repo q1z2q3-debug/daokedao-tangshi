@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="萍字字源图：水面上平铺的一层草">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">萍 · 水 面 上 平 铺 的 一 层 草</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：水面上平铺的草 -->
+  <line x1="110" y1="300" x2="370" y2="300" stroke="#4a7a96" stroke-width="3"/>
+  <g stroke="#3f6b4a" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M132 300 C 132 288, 132 282, 134 276"/>
+    <path d="M152 300 C 152 286, 152 280, 154 272"/>
+    <path d="M172 300 C 172 288, 172 282, 174 276"/>
+    <path d="M192 300 C 192 284, 192 278, 194 270"/>
+    <path d="M212 300 C 212 288, 212 282, 214 276"/>
+    <path d="M232 300 C 232 286, 232 280, 234 272"/>
+    <path d="M252 300 C 252 288, 252 282, 254 276"/>
+    <path d="M272 300 C 272 284, 272 278, 274 270"/>
+    <path d="M292 300 C 292 288, 292 282, 294 276"/>
+    <path d="M312 300 C 312 286, 312 280, 314 272"/>
+    <path d="M332 300 C 332 288, 332 282, 334 276"/>
+    <path d="M352 300 C 352 284, 352 278, 354 270"/>
+  </g>
+  <g stroke="#4a7a96" stroke-width="3.4" fill="none" stroke-linecap="round">
+    <path d="M120 330 C 160 322, 200 338, 240 330 C 280 322, 320 338, 360 330"/>
+    <path d="M120 356 C 160 348, 200 364, 240 356 C 280 348, 320 364, 360 356"/>
+  </g>
+  <text class="lab" x="240" y="404" text-anchor="middle">草 不 扎 根 ， 平 铺 在 水 上</text>
+  <text class="lab" x="240" y="432" text-anchor="middle">一 片 连 着 一 片 ， 就 是 萍</text>
+
+  <text class="red" x="430" y="330" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="740" y="356" font-size="190" text-anchor="middle">萍</text>
+  <text class="lab" x="740" y="410" text-anchor="middle">艹 ＋ 氵 ＋ 平（平是声）</text>
+
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">上 面 是 草 ， 下 面 是 水 ， 中 间 一 个 「 平 」 字 给 它 声 音 —— 草 平 铺 在 水 面 ， 就 是 萍 。</text>
+  <text class="cap2" x="60" y="584">浮 萍 没 有 根 ， 风 往 哪 边 吹 就 往 哪 边 走 ， 一 片 挨 着 一 片 ， 把 水 面 盖 成 一 整 块 绿 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 浮 萍 一 道 开 」—— 小 船 划 过 去 ， 绿 被 分 开 一 条 缝 ， 水 露 出 来 。</text>
+  <text class="cap2" x="60" y="680">孩 子 想 藏 ， 可 是 水 面 替 他 记 了 一 笔 。这 就 是 「 不 解 藏 踪 迹 」。</text>
+</svg>
