@@ -92,6 +92,17 @@ def norm(src, out, target=2700):
     print(f"norm   {out}  rms {r2:.0f}  peak {db(p2):.1f} dB")
 
 
+def stretch(src, out, target):
+    """把语音拉到指定总时长（保音高），用于吟诵定腔。"""
+    d = dur(src); f = d / float(target)
+    af = ["atempo=%.3f" % max(f, 0.5)]
+    rem = f / max(f, 0.5)
+    if abs(rem - 1) > 0.01:
+        af.append("atempo=%.3f" % rem)
+    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", ",".join(af), out])
+    print(f"stretch {out}  {d:.1f}s -> {dur(out):.1f}s")
+
+
 def embed(page, a_mp3, b_mp3):
     import re
     s = open(page, encoding="utf-8").read()
@@ -133,6 +144,7 @@ def main():
     elif c == "stitch": stitch(a[0], a[1], a[2])
     elif c == "mix":  mix(a[0], a[1], a[2])
     elif c == "norm": norm(a[0], a[1])
+    elif c == "stretch": stretch(a[0], a[1], float(a[2]))
     elif c == "embed": embed(a[0], a[1], a[2])
     elif c == "verify": verify(a[0])
     else: print(__doc__); sys.exit(2)
