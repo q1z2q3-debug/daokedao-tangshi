@@ -48,3 +48,14 @@ bash scripts/mix_bgm.sh 人声.wav 输出.wav 音频/底乐-竹笛远山.wav
 ## 许可
 
 文本与图：CC BY-NC-SA 4.0（署名—非商业—相同方式共享）。
+
+## 技能包
+
+`skills/daokedao-poem-audio/` 是本项目的音轨流水线技能（吟诵／跟读、报题、底乐、
+base64 内嵌、成片校验），六步一条命令：
+
+```bash
+python3 skills/daokedao-poem-audio/scripts/poem_audio.py verify docs/lesson002.html
+```
+
+详见 [skills/daokedao-poem-audio/SKILL.md](skills/daokedao-poem-audio/SKILL.md)。
