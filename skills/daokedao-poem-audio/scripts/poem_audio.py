@@ -92,6 +92,34 @@ def norm(src, out, target=2700):
     print(f"norm   {out}  rms {r2:.0f}  peak {db(p2):.1f} dB")
 
 
+def f0(path):
+    """粗测基频中位数（Hz），用来守嗓音门槛：吟诵须落在 100–128 Hz。"""
+    import numpy as np
+    w = wave.open(path); sr = w.getframerate()
+    d = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(float)
+    hop = int(sr * 0.05); vals = []
+    for i in range(0, len(d) - hop * 2, hop):
+        x = d[i:i + hop]
+        if (x ** 2).mean() ** 0.5 < 500:
+            continue
+        x = x - x.mean()
+        ac = np.correlate(x, x, "full")[len(x) - 1:]
+        lo, hi = int(sr / 400), int(sr / 70)
+        if hi >= len(ac):
+            continue
+        p = int(ac[lo:hi].argmax()) + lo
+        if ac[p] > 0.3 * ac[0]:
+            vals.append(sr / p)
+    return float(np.median(vals)) if vals else 0.0
+
+
+def voicemark(path, lo=100, hi=128):
+    v = f0(path)
+    ok = lo <= v <= hi
+    print(f"voicemark {path}  f0 {v:.1f} Hz  " + ("OK" if ok else f"!! 越界（须 {lo}–{hi}）"))
+    return ok
+
+
 def stretch(src, out, target):
     """把语音拉到指定总时长（保音高），用于吟诵定腔。"""
     d = dur(src); f = d / float(target)
@@ -145,6 +173,9 @@ def main():
     elif c == "mix":  mix(a[0], a[1], a[2])
     elif c == "norm": norm(a[0], a[1])
     elif c == "stretch": stretch(a[0], a[1], float(a[2]))
+    elif c == "voicemark":
+        ok = voicemark(a[0]) if len(a) == 1 else voicemark(a[0], float(a[1]), float(a[2]))
+        sys.exit(0 if ok else 1)
     elif c == "embed": embed(a[0], a[1], a[2])
     elif c == "verify": verify(a[0])
     else: print(__doc__); sys.exit(2)
