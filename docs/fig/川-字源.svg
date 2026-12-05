@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="川字字源图：两岸之间三道水流">
+  <defs>
+    <style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .dash{fill:none;stroke:#a89e8c;stroke-width:2;stroke-dasharray:7 5}
+    </style>
+  </defs>
+  <rect class="paper" width="1000" height="700"/>
+
+  <text class="cap" x="60" y="64">川 · 两 岸 之 间 三 道 水</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+
+  <!-- 左：两岸夹水 -->
+  <path class="ink" d="M186 196 L176 396" stroke="#8d8578" stroke-width="5"/>
+  <path class="ink" d="M330 196 L340 396" stroke="#8d8578" stroke-width="5"/>
+  <g stroke="#3f6f8a" stroke-width="3.4" fill="none" stroke-linecap="round">
+    <path d="M226 200 C218 252 234 306 224 356 C220 374 218 386 218 394"/>
+    <path d="M258 200 C250 252 266 306 256 356 C252 374 250 386 250 394"/>
+    <path d="M290 200 C282 252 298 306 288 356 C284 374 282 386 282 394"/>
+  </g>
+  <line class="dash" x1="150" y1="396" x2="370" y2="396"/>
+
+  <text class="lab" x="258" y="442" text-anchor="middle">两 条 线 是 岸 ， 中 间 三 道 是 水</text>
+  <text class="lab" x="258" y="470" text-anchor="middle">水 往 下 走 ， 一 直 不 停</text>
+
+  <text class="red" x="430" y="330" font-size="46" text-anchor="middle">＝</text>
+
+  <!-- 右：字 -->
+  <text class="glyph" x="740" y="352" font-size="190" text-anchor="middle">川</text>
+  <text class="lab" x="740" y="410" text-anchor="middle">三 笔 ， 就 是 一 条 河</text>
+
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">川 是 象 形 字 ： 三 道 竖 笔 是 流 水 ， 两 边 留 白 是 岸 。 一 个 字 ， 一 条 河 。</text>
+  <text class="cap2" x="60" y="584">水 里 有 块 陆 地 ， 三 笔 各 加 一 点 ， 就 是 「 州 」 —— 许 多 地 名 带 这 个 字 。</text>
+  <text class="cap2" x="60" y="644">诗 里 「 遥 看 瀑 布 挂 前 川 」： 川 是 山 前 那 条 河 ， 瀑 布 就 挂 在 河 的 上 头 。</text>
+  <text class="cap2" x="60" y="680">瀑 布 不 是 独 立 的 景 ， 它 是 一 条 河 从 天 上 掉 下 来 的 那 一 段 。</text>
+</svg>
