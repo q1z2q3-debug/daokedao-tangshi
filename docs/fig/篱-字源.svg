@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="篱字字源图">
+<defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+    </style></defs>
+<rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64" font-size="26" text-anchor="start" letter-spacing="4">篱 · 竹 编 的 墙</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <rect x="92" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
+  <text class="glyph" x="150" y="250" font-size="64" text-anchor="middle">竹</text>
+  <text class="lab" x="150" y="322" font-size="18" text-anchor="middle" letter-spacing="1">竹</text>
+  <text class="lab" x="240.0" y="248" font-size="30" text-anchor="middle">＋</text>
+  <rect x="272" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
+  <text class="glyph" x="330" y="250" font-size="64" text-anchor="middle">离</text>
+  <text class="lab" x="330" y="322" font-size="18" text-anchor="middle" letter-spacing="1">声旁</text>
+  <text class="lab" x="600" y="250" font-size="54" text-anchor="middle">＝</text>
+  <text class="glyph" x="800" y="370" font-size="210" text-anchor="middle">篱</text>
+  <text class="cap2" x="60" y="548" font-size="20" text-anchor="start" letter-spacing="1.5">篱从竹，离声：竹编的围墙。</text>
+  <text class="cap2" x="60" y="584" font-size="20" text-anchor="start" letter-spacing="1.5">“篱边”：篱笆旁边。</text>
+  <text class="cap2" x="60" y="644" font-size="20" text-anchor="start" letter-spacing="1.5">篱是半开的边界，人能看，也能绕。</text>
+  <text class="cap2" x="60" y="680" font-size="20" text-anchor="start" letter-spacing="1.5">一个“绕”字，篱就有了路。</text>
+</svg>

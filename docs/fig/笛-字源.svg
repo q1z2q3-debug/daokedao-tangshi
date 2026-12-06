@@ -1,35 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="笛字字源图：竹与孔">
-  <defs><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="笛字字源图">
+<defs><style>
       .paper{fill:#f7f4ec}
       .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
-      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
       .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
       .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
       .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
-      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
       .thin{fill:none;stroke:#a89e8c;stroke-width:2}
-      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
-  </style></defs>
-  <rect class="paper" width="1000" height="700"/>
-  <text class="cap" x="60" y="64">笛 · 一 根 竹 管 上 开 了 孔</text>
+    </style></defs>
+<rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64" font-size="26" text-anchor="start" letter-spacing="4">笛 · 竹 制 吹 管</text>
   <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
-  <rect x="150" y="280" width="220" height="34" rx="16" class="bronze"/>
-  <g fill="#f7f4ec" stroke="#1f2328" stroke-width="3">
-    <circle cx="200" cy="297" r="7"/><circle cx="228" cy="297" r="7"/><circle cx="256" cy="297" r="7"/><circle cx="284" cy="297" r="7"/>
-  </g>
-  <path class="ink" d="M370 284 C392 296 392 300 370 312" stroke-width="3"/>
-  <g stroke="#9b2d20" stroke-width="2.6" fill="none" opacity="0.8">
-    <path d="M404 268 C420 284 420 300 404 316"/>
-    <path d="M424 252 C448 280 448 304 424 332"/>
-  </g>
-  <text class="lab" x="250" y="452" text-anchor="middle">竹子做的管，一排孔，吹出声音</text>
-  <text class="lab" x="250" y="480" text-anchor="middle">夜里远远传来，就叫「暗飞声」</text>
-  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
-  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">笛</text>
-  <text class="lab" x="742" y="410" text-anchor="middle">笛：竹（材料）＋ 由（声）</text>
-  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
-  <text class="cap2" x="60" y="548">笛 ： 竹 管 制 成 ， 故 又 称 竹 笛 。</text>
-  <text class="cap2" x="60" y="584">「 玉 笛 」 是 美 称 ， 不 是 玉 做 的 。</text>
-  <text class="cap2" x="60" y="644">「 暗 」 是 看 不 见 人 ， 只 听 见 声 。</text>
-  <text class="cap2" x="60" y="680">教 法 ： 隔 屋 播 笛 声 ， 让 孩 子 找 声 源 。</text>
+  <rect x="92" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
+  <text class="glyph" x="150" y="250" font-size="64" text-anchor="middle">竹</text>
+  <text class="lab" x="150" y="322" font-size="18" text-anchor="middle" letter-spacing="1">竹</text>
+  <text class="lab" x="240.0" y="248" font-size="30" text-anchor="middle">＋</text>
+  <rect x="272" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
+  <text class="glyph" x="330" y="250" font-size="64" text-anchor="middle">由</text>
+  <text class="lab" x="330" y="322" font-size="18" text-anchor="middle" letter-spacing="1">声旁</text>
+  <text class="lab" x="600" y="250" font-size="54" text-anchor="middle">＝</text>
+  <text class="glyph" x="800" y="370" font-size="210" text-anchor="middle">笛</text>
+  <text class="cap2" x="60" y="548" font-size="20" text-anchor="start" letter-spacing="1.5">笛从竹，由声：竹制的横吹乐器。</text>
+  <text class="cap2" x="60" y="584" font-size="20" text-anchor="start" letter-spacing="1.5">笛声清越，最宜送别。</text>
+  <text class="cap2" x="60" y="644" font-size="20" text-anchor="start" letter-spacing="1.5">“数声风笛”：只听见几声，断续。</text>
+  <text class="cap2" x="60" y="680" font-size="20" text-anchor="start" letter-spacing="1.5">断续的笛声，比一曲更怅。</text>
 </svg>

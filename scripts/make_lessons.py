@@ -22,8 +22,10 @@ import data_055_059 as d1  # noqa: E402
 import data_060_064 as d2  # noqa: E402
 import data_065_069 as d3  # noqa: E402
 import data_070_074 as d4  # noqa: E402
+import data_075_079 as d5  # noqa: E402
+import data_080_084 as d6  # noqa: E402
 
-LESSONS = d1.L + d2.L + d3.L + d4.L
+LESSONS = d1.L + d2.L + d3.L + d4.L + d5.L + d6.L
 FIG = os.path.join(ROOT, "docs", "fig")
 KE = os.path.join(ROOT, "课")
 
