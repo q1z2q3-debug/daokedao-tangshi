@@ -3,3 +3,4 @@ dist/apk-*/build/
 dist/apk-*/.debug.keystore
 *.idsig
 *.keystore
+dist/*.apk
