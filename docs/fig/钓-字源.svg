@@ -1,31 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="钓字字源图：钩与鱼">
-  <defs><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="钓字字源图">
+<defs><style>
       .paper{fill:#f7f4ec}
       .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
-      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
       .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
       .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
       .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
-      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
       .thin{fill:none;stroke:#a89e8c;stroke-width:2}
-      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
-  </style></defs>
-  <rect class="paper" width="1000" height="700"/>
-  <text class="cap" x="60" y="64">钓 · 一 根 线 ， 一 只 钩</text>
+    </style></defs>
+<rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64" font-size="26" text-anchor="start" letter-spacing="4">钓 · 用 钩 取 鱼</text>
   <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
-  <path class="ink" d="M180 170 C240 200 260 260 258 330 C256 372 236 392 214 384 C196 376 196 352 210 344" stroke-width="4"/>
-  <path class="ink" d="M258 330 L258 400" stroke-width="3" stroke-dasharray="7 7" opacity="0.5"/>
-  <path class="bronze" d="M320 330 C356 330 372 354 360 372 C348 390 316 388 306 372" stroke-width="4"/>
-  <circle cx="332" cy="352" r="4" fill="#1f2328"/>
-  <path class="ink" d="M150 404 C196 392 250 392 292 402" stroke-width="3" opacity="0.6"/>
-  <text class="lab" x="250" y="452" text-anchor="middle">一根线垂下去，末头是一只弯钩</text>
-  <text class="lab" x="250" y="480" text-anchor="middle">钩要弯，鱼才咬得住</text>
-  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
-  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">钓</text>
-  <text class="lab" x="742" y="410" text-anchor="middle">钓：钅（金属钩）＋ 勺（声）</text>
-  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
-  <text class="cap2" x="60" y="548">钓 ： 金 属 的 钩 ， 用 来 取 鱼 。</text>
-  <text class="cap2" x="60" y="584">「 学 垂 纶 」 ： 纶 是 钓 线 ， 垂 纶 即 垂 钓 。</text>
-  <text class="cap2" x="60" y="644">这 一 首 的 主 角 是 孩 子 自 己 。</text>
-  <text class="cap2" x="60" y="680">教 法 ： 演 一 遍 侧 坐 、 摇 手 、 不 说 话 。</text>
+  <rect x="92" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
+  <text class="glyph" x="150" y="250" font-size="64" text-anchor="middle">钅</text>
+  <text class="lab" x="150" y="322" font-size="18" text-anchor="middle" letter-spacing="1">金属</text>
+  <text class="lab" x="240.0" y="248" font-size="30" text-anchor="middle">＋</text>
+  <rect x="272" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
+  <text class="glyph" x="330" y="250" font-size="64" text-anchor="middle">勺</text>
+  <text class="lab" x="330" y="322" font-size="18" text-anchor="middle" letter-spacing="1">声旁</text>
+  <text class="lab" x="600" y="250" font-size="54" text-anchor="middle">＝</text>
+  <text class="glyph" x="800" y="370" font-size="210" text-anchor="middle">钓</text>
+  <text class="cap2" x="60" y="548" font-size="20" text-anchor="start" letter-spacing="1.5">钓从金，勺声：用钩取鱼。</text>
+  <text class="cap2" x="60" y="584" font-size="20" text-anchor="start" letter-spacing="1.5">“钓鱼湾”：可以钓鱼的河湾。</text>
+  <text class="cap2" x="60" y="644" font-size="20" text-anchor="start" letter-spacing="1.5">湾是静的，船进来才显出动。</text>
+  <text class="cap2" x="60" y="680" font-size="20" text-anchor="start" letter-spacing="1.5">一个字，给出一个安静的去处。</text>
 </svg>

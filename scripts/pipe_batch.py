@@ -57,6 +57,11 @@ LESSONS = [
     ("092", "小松", ['092a', '092b'], "竹笛远山"),
     ("093", "社日", ['093a', '093b'], "箫声空山"),
     ("094", "雨晴", ['094a', '094b'], "古琴散板"),
+    ("095", "溪居即事", ["095a", "095b"], "古琴散板"),
+    ("096", "牧童", ["096a", "096b"], "竹笛远山"),
+    ("097", "巴女谣", ["097a", "097b"], "古筝夜月"),
+    ("098", "剑客", ["098a", "098b"], "箫声空山"),
+    ("099", "登幽州台歌", ["099a", "099b"], "古琴散板"),
 ]
 
 
@@ -128,7 +133,7 @@ def build(code, title, blocks, bgm):
 
 if __name__ == "__main__":
     only = sys.argv[sys.argv.index("--only") + 1].split(",") if "--only" in sys.argv else None
-    _tail = LESSONS[30:]
+    _tail = LESSONS[40:]
     for code, title, blocks, bgm in _tail:
         if only and code not in only:
             continue
