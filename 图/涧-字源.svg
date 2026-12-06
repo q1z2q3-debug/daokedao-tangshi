@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="涧字字源图：水与门">
-  <defs><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="涧字字源图">
+<defs><style>
       .paper{fill:#f7f4ec}
       .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
       .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
@@ -8,29 +8,21 @@
       .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
       .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
       .thin{fill:none;stroke:#a89e8c;stroke-width:2}
-      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
-  </style></defs>
+    </style></defs>
   <rect class="paper" width="1000" height="700"/>
-  <text class="cap" x="60" y="64">涧 · 两 山 之 间 的 水</text>
+  <text class="cap" x="60" y="64" font-size="26" text-anchor="start" letter-spacing="4">涧 · 两 山 之 间 的 水</text>
   <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
-  <path class="bronze" d="M186 180 L286 180 L286 370 L186 370 Z"/>
-  <path class="bronze" d="M314 180 L414 180 L414 370 L314 370 Z"/>
-  <path class="ink" d="M286 200 C300 240 300 320 286 356" stroke-width="5"/>
-  <path class="ink" d="M314 200 C300 240 300 320 314 356" stroke-width="5"/>
-  <g stroke="#1f2328" stroke-width="3.4" fill="none" opacity="0.9">
-    <path d="M296 210 C288 226 304 238 296 254"/>
-    <path d="M296 268 C288 284 304 296 296 312"/>
-    <path d="M296 326 C288 340 300 348 296 356"/>
-  </g>
-  <g fill="#1f2328"><circle cx="150" cy="240" r="7"/><circle cx="138" cy="286" r="7"/><circle cx="152" cy="332" r="7"/></g>
-  <text class="lab" x="250" y="440" text-anchor="middle">两山夹出一道缝，水从缝里流</text>
-  <text class="lab" x="250" y="468" text-anchor="middle">这道水，就叫涧</text>
-  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
-  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">涧</text>
-  <text class="lab" x="742" y="410" text-anchor="middle">涧：氵 ＋ 間（两山夹一缝）</text>
-  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
-  <text class="cap2" x="60" y="548">涧 是 形 声 字 ： 三 点 水 ＋ 間 （ 声 ） 。</text>
-  <text class="cap2" x="60" y="584">本 义 是 两 山 之 间 的 水 沟 。</text>
-  <text class="cap2" x="60" y="644">「 时 鸣 春 涧 中 」 ： 鸟 在 山 沟 里 叫 。</text>
-  <text class="cap2" x="60" y="680">山 空 、 有 水 ， 声 音 才 传 得 清 。</text>
+  <rect x="92" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
+  <text class="glyph" x="150" y="250" font-size="68" text-anchor="middle">氵</text>
+  <text class="lab" x="150" y="322" font-size="18" text-anchor="middle" letter-spacing="1">水</text>
+  <text class="lab" x="240.0" y="248" font-size="32" text-anchor="middle">＋</text>
+  <rect x="272" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
+  <text class="glyph" x="330" y="250" font-size="68" text-anchor="middle">间</text>
+  <text class="lab" x="330" y="322" font-size="18" text-anchor="middle" letter-spacing="1">夹缝</text>
+  <text class="lab" x="600" y="250" font-size="56" text-anchor="middle">＝</text>
+  <text class="glyph" x="800" y="370" font-size="210" text-anchor="middle">涧</text>
+  <text class="cap2" x="60" y="548" font-size="20" text-anchor="start" letter-spacing="1.5">涧从水，间声：山夹着的一条水。</text>
+  <text class="cap2" x="60" y="584" font-size="20" text-anchor="start" letter-spacing="1.5">「涧边生」：幽草长在水边石缝里。</text>
+  <text class="cap2" x="60" y="644" font-size="20" text-anchor="start" letter-spacing="1.5">涧水浅而急，声音清。</text>
+  <text class="cap2" x="60" y="680" font-size="20" text-anchor="start" letter-spacing="1.5">滁州西涧在今安徽滁州城西。</text>
 </svg>
