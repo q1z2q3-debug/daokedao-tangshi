@@ -52,11 +52,18 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:14px;
  table{font-size:13px}
  th,td{padding:7px 8px}
 }
+
+.chip-label{letter-spacing:.14em;color:var(--ink2)}
+button.chip{font:inherit;font-size:14px;letter-spacing:.06em;color:var(--ink);background:#fff;
+  border:1px solid var(--line);border-radius:2px;padding:9px 14px;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;margin:0 8px 10px 0}
+button.chip.on{background:var(--ink);color:#F7F4EE;border-color:var(--ink)}
+a.card[hidden]{display:none}
 </style>
 </head>
 <body>
 <div class="page">
-  <div class="top"><span>润泽说 道可道之唐诗 · 蒙学</span><span>v1.7.2 · 九十九课 · 封面出、图文音齐</span></div>
+  <div class="top"><span>润泽说 道可道之唐诗 · 蒙学</span><span>v1.7.3 · 九十九课 · 按年龄可筛、离线可读</span></div>
 
   <h1>唐　诗</h1>
   <div class="sub">润 泽 说 · 道 可 道 · 蒙 学 读 本</div>
@@ -66,119 +73,124 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:14px;
     <p>每课一张<b>拼音声调线谱</b>：五条横线是五度高低，红线是字的声调走向，线长即音长——平声拖、仄声收。下面接拼音、接田字格，读、唱、写共用一条视线。吟诵与跟读各一条音频，一课一件底乐，琴筝笛箫，不固定。</p>
   </div>
 
-  <div class="meta">
-    <span>九辑 · 九十九首</span><span>初段 3–6 岁 18 首</span><span>中段 6–8 岁 42 首</span><span>高段 8–11 岁 39 首</span>
+  <div class="meta chips">
+    <span class="chip-label">九辑 · 九十九首</span>
+    <button class="chip on" data-band="all">全部 · 99 首</button>
+    <button class="chip" data-band="chu">初段 3–6 岁 · 5 首</button>
+    <button class="chip" data-band="zhong">中段 6–8 岁 · 52 首</button>
+    <button class="chip" data-band="gao">高段 8–11 岁 · 42 首</button>
   </div>
+  <p class="small" id="filterNote" hidden></p>
 
   <!-- apk-dl:start -->
   <h2>安卓离线包</h2>
   <p class="small">九十九课整本装进手机：断网可读、零权限、宋体内置，九十九条跟读音轨全在包内，不必联网。<br>
-  <a href="dl/daokedao-tangshi-v1.7.2.apk">daokedao-tangshi-v1.7.2.apk</a>（63 MB）· 校验值见 <a href="dl/SHA256SUMS.txt">SHA256SUMS.txt</a>（SHA-256 809fef27…）。</p>
+  <a href="dl/daokedao-tangshi-v1.7.3.apk">daokedao-tangshi-v1.7.3.apk</a>（63 MB）· 校验值见 <a href="dl/SHA256SUMS.txt">SHA256SUMS.txt</a>（SHA-256 6b34463e…）。</p>
   <!-- apk-dl:end -->
 
   <figure class="cover"><a href="lesson001.html"><img src="fig/封面-道可道之唐诗.jpg" alt="《润泽说 道可道之唐诗》封面：月洞门内一卷溪山，孩子背影扶卷"></a><figcaption>封面 · 月洞门里一卷溪山，孩子扶卷回望</figcaption></figure>
 
-  <h2>已开之课</h2>
+  <h2 id="lessons">已开之课</h2>
   <div class="lessons">
-    <a class="card" href="lesson099.html"><span class="n">第〇九九</span><span class="t">登幽州台歌</span><span class="d">陈子昂 · 古体 · 收卷 · 天地悠悠</span></a>
-    <a class="card" href="lesson098.html"><span class="n">第〇九八</span><span class="t">剑客</span><span class="d">贾岛 · 五绝仄韵 · 十年一剑</span></a>
-    <a class="card" href="lesson097.html"><span class="n">第〇九七</span><span class="t">巴女谣</span><span class="d">于鹄 · 七绝 · 民歌 · 记住那棵芭蕉</span></a>
-    <a class="card" href="lesson096.html"><span class="n">第〇九六</span><span class="t">牧童</span><span class="d">吕岩 · 七绝 · 不脱蓑衣卧月明</span></a>
-    <a class="card" href="lesson095.html"><span class="n">第〇九五</span><span class="t">溪居即事</span><span class="d">崔道融 · 七绝 · 一场小误会</span></a>
-    <a class="card" href="lesson094.html"><span class="n">第〇九四</span><span class="t">雨晴</span><span class="d">王驾 · 七绝 · 翻案 · 春色在邻家</span></a>
-    <a class="card" href="lesson093.html"><span class="n">第〇九三</span><span class="t">社日</span><span class="d">王驾 · 七绝 · 风俗 · 一村皆醉</span></a>
-    <a class="card" href="lesson092.html"><span class="n">第〇九二</span><span class="t">小松</span><span class="d">杜荀鹤 · 七绝 · 咏物 · 长成才被看见</span></a>
-    <a class="card" href="lesson091.html"><span class="n">第〇九一</span><span class="t">雪</span><span class="d">罗隐 · 五绝 · 翻案 · 瑞归谁</span></a>
-    <a class="card" href="lesson090.html"><span class="n">第〇九〇</span><span class="t">蜂</span><span class="d">罗隐 · 七绝 · 咏物 · 一问到底</span></a>
-    <a class="card" href="lesson089.html"><span class="n">第〇八九</span><span class="t">农家</span><span class="d">颜仁郁 · 七绝 · 悯农 · 谷非自生</span></a>
-    <a class="card" href="lesson088.html"><span class="n">第〇八八</span><span class="t">钱塘湖春行</span><span class="d">白居易 · 七律 · 体例新项 · 白氏六课</span></a>
-    <a class="card" href="lesson087.html"><span class="n">第〇八七</span><span class="t">夜雪</span><span class="d">白居易 · 五绝 · 白氏六课 · 全篇不写雪</span></a>
-    <a class="card" href="lesson086.html"><span class="n">第〇八六</span><span class="t">村夜</span><span class="d">白居易 · 七绝 · 仄韵 · 白氏六课</span></a>
-    <a class="card" href="lesson085.html"><span class="n">第〇八五</span><span class="t">遗爱寺</span><span class="d">白居易 · 五绝 · 白氏六课 · 耳朵写的</span></a>
-    <a class="card" href="lesson084.html"><span class="n">第〇八四</span><span class="t">白云泉</span><span class="d">白居易 · 七绝 · 白氏六课 · 与世无争</span></a>
-    <a class="card" href="lesson083.html"><span class="n">第〇八三</span><span class="t">大林寺桃花</span><span class="d">白居易 · 七绝 · 白氏六课 · 春迟一步</span></a>
-    <a class="card" href="lesson082.html"><span class="n">第〇八二</span><span class="t">菊花</span><span class="d">元稹 · 七绝 · 咏物 · 爱在最后</span></a>
-    <a class="card" href="lesson081.html"><span class="n">第〇八一</span><span class="t">题菊花</span><span class="d">黄巢 · 七绝 · 咏物 · 气魄极大</span></a>
-    <a class="card" href="lesson080.html"><span class="n">第〇八〇</span><span class="t">秋词</span><span class="d">刘禹锡 · 七绝 · 翻案 · 秋胜春朝</span></a>
-    <a class="card" href="lesson079.html"><span class="n">第〇七九</span><span class="t">金缕衣</span><span class="d">杜秋娘 · 七绝 · 说理 · 惜时</span></a>
-    <a class="card" href="lesson078.html"><span class="n">第〇七八</span><span class="t">晚春</span><span class="d">韩愈 · 七绝 · 万物抢时</span></a>
-    <a class="card" href="lesson077.html"><span class="n">第〇七七</span><span class="t">春雪</span><span class="d">韩愈 · 七绝 · 拟人 · 雪作飞花</span></a>
-    <a class="card" href="lesson076.html"><span class="n">第〇七六</span><span class="t">淮上与友人别</span><span class="d">郑谷 · 七绝 · 送别 · 各向天涯</span></a>
-    <a class="card" href="lesson075.html"><span class="n">第〇七五</span><span class="t">使至塞上</span><span class="d">王维 · 五律 · 边塞 · 形状入诗</span></a>
-    <a class="card" href="lesson074.html"><span class="n">第〇七四</span><span class="t">山居秋暝</span><span class="d">王维 · 五律 · 辋川 · 声色俱全</span></a>
-    <a class="card" href="lesson073.html"><span class="n">第〇七三</span><span class="t">田园乐·其六</span><span class="d">王维 · 六绝 · 体例新项 · 六言</span></a>
-    <a class="card" href="lesson072.html"><span class="n">第〇七二</span><span class="t">辛夷坞</span><span class="d">王维 · 五绝 · 辋川 · 花自开落</span></a>
-    <a class="card" href="lesson071.html"><span class="n">第〇七一</span><span class="t">杂诗</span><span class="d">王维 · 五绝 · 乡思 · 只问寒梅</span></a>
-    <a class="card" href="lesson070.html"><span class="n">第〇七〇</span><span class="t">送别</span><span class="d">王维 · 六句古体 · 三问三答</span></a>
-    <a class="card" href="lesson069.html"><span class="n">第〇六九</span><span class="t">山中送别</span><span class="d">王维 · 五绝 · 送完之后</span></a>
-    <a class="card" href="lesson068.html"><span class="n">第〇六八</span><span class="t">终南望余雪</span><span class="d">祖咏 · 五绝 · 意尽而止</span></a>
-    <a class="card" href="lesson067.html"><span class="n">第〇六七</span><span class="t">塞下曲·其三</span><span class="d">卢纶 · 五绝 · 大雪满弓刀</span></a>
-    <a class="card" href="lesson066.html"><span class="n">第〇六六</span><span class="t">从军行</span><span class="d">王昌龄 · 七绝 · 三景一志</span></a>
-    <a class="card" href="lesson065.html"><span class="n">第〇六五</span><span class="t">凉州词</span><span class="d">王翰 · 七绝 · 以醉写痛</span></a>
-    <a class="card" href="lesson064.html"><span class="n">第〇六四</span><span class="t">题都城南庄</span><span class="d">崔护 · 七绝 · 今昔 · 桃花依旧</span></a>
-    <a class="card" href="lesson063.html"><span class="n">第〇六三</span><span class="t">春望</span><span class="d">杜甫 · 五律 · 家国 · 草木深</span></a>
-    <a class="card" href="lesson062.html"><span class="n">第〇六二</span><span class="t">绝句·江碧鸟逾白</span><span class="d">杜甫 · 五绝 · 四色 · 以乐景写哀</span></a>
-    <a class="card" href="lesson061.html"><span class="n">第〇六一</span><span class="t">望岳</span><span class="d">杜甫 · 五律 · 登临 · 会当凌绝顶</span></a>
-    <a class="card" href="lesson060.html"><span class="n">第〇六〇</span><span class="t">浪淘沙</span><span class="d">刘禹锡 · 七绝 · 气象 · 直上银河</span></a>
-    <a class="card" href="lesson059.html"><span class="n">第〇五九</span><span class="t">竹枝词</span><span class="d">刘禹锡 · 七绝 · 民歌 · 双关晴情</span></a>
-    <a class="card" href="lesson058.html"><span class="n">第〇五八</span><span class="t">秋思</span><span class="d">张籍 · 七绝 · 乡愁 · 又开封</span></a>
-    <a class="card" href="lesson057.html"><span class="n">第〇五七</span><span class="t">乌衣巷</span><span class="d">刘禹锡 · 七绝 · 怀古 · 燕子认旧家</span></a>
-    <a class="card" href="lesson056.html"><span class="n">第〇五六</span><span class="t">独坐敬亭山</span><span class="d">李白 · 五绝 · 山水 · 以山为友</span></a>
-    <a class="card" href="lesson055.html"><span class="n">第〇五五</span><span class="t">宿建德江</span><span class="d">孟浩然 · 五绝 · 羁旅 · 月近人</span></a>
-    <a class="card" href="lesson054.html"><span class="n">第〇五四</span><span class="t">马诗</span><span class="d">李贺 · 五绝 · 咏物寄志 · 以马喻人</span></a>
-    <a class="card" href="lesson053.html"><span class="n">第〇五三</span><span class="t">秋浦歌</span><span class="d">李白 · 五绝 · 夸张 · 问而不答</span></a>
-    <a class="card" href="lesson052.html"><span class="n">第〇五二</span><span class="t">早春呈水部张十八员外</span><span class="d">韩愈 · 七绝 · 观察 · 近却无</span></a>
-    <a class="card" href="lesson051.html"><span class="n">第〇五一</span><span class="t">秋夕</span><span class="d">杜牧 · 七绝 · 冷暖字眼 · 扑流萤</span></a>
-    <a class="card" href="lesson050.html"><span class="n">第〇五〇</span><span class="t">送杜少府之任蜀州</span><span class="d">王勃 · 五律 · 送别 · 五十课成卷</span></a>
-    <a class="card" href="lesson049.html"><span class="n">第〇四九</span><span class="t">滁州西涧</span><span class="d">韦应物 · 七绝 · 无人之境 · 舟自横</span></a>
-    <a class="card" href="lesson048.html"><span class="n">第〇四八</span><span class="t">芙蓉楼送辛渐</span><span class="d">王昌龄 · 七绝 · 送别 · 冰心玉壶</span></a>
-    <a class="card" href="lesson047.html"><span class="n">第〇四七</span><span class="t">望洞庭</span><span class="d">刘禹锡 · 七绝 · 比喻 · 大小互换</span></a>
-    <a class="card" href="lesson046.html"><span class="n">第〇四六</span><span class="t">幼女词</span><span class="d">施肩吾 · 五绝 · 小儿 · 仄韵首课</span></a>
-    <a class="card" href="lesson045.html"><span class="n">第〇四五</span><span class="t">春夜洛城闻笛</span><span class="d">李白 · 七绝 · 闻声 · 听觉主场</span></a>
-    <a class="card" href="lesson044.html"><span class="n">第〇四四</span><span class="t">过故人庄</span><span class="d">孟浩然 · 五律 · 访友 · 田园</span></a>
-    <a class="card" href="lesson043.html"><span class="n">第〇四三</span><span class="t">渡汉江</span><span class="d">宋之问 · 五绝 · 回乡 · 不敢问</span></a>
-    <a class="card" href="lesson042.html"><span class="n">第〇四二</span><span class="t">小儿垂钓</span><span class="d">胡令能 · 七绝 · 童趣 · 孩子主角</span></a>
-    <a class="card" href="lesson041.html"><span class="n">第〇四一</span><span class="t">风</span><span class="d">李峤 · 五绝 · 咏物 · 不犯题</span></a>
-    <a class="card" href="lesson040.html"><span class="n">第〇四〇</span><span class="t">出塞</span><span class="d">王昌龄 · 七绝 · 边塞 · 时空</span></a>
-    <a class="card" href="lesson039.html"><span class="n">第〇三九</span><span class="t">江南春</span><span class="d">杜牧 · 七绝 · 江南 · 数量虚指</span></a>
-    <a class="card" href="lesson038.html"><span class="n">第〇三八</span><span class="t">清明</span><span class="d">杜牧 · 七绝 · 节令 · 问而不答</span></a>
-    <a class="card" href="lesson037.html"><span class="n">第〇三七</span><span class="t">山行</span><span class="d">杜牧 · 七绝 · 秋山 · 比较</span></a>
-    <a class="card" href="lesson036.html"><span class="n">第〇三六</span><span class="t">暮江吟</span><span class="d">白居易 · 七绝 · 江景 · 对比色</span></a>
-    <a class="card" href="lesson035.html"><span class="n">第〇三五</span><span class="t">赋得古原草送别</span><span class="d">白居易 · 五言 · 草木 · 生命循环</span></a>
-    <a class="card" href="lesson034.html"><span class="n">第〇三四</span><span class="t">春夜喜雨</span><span class="d">杜甫 · 五律 · 春雨 · 首见无声</span></a>
-    <a class="card" href="lesson033.html"><span class="n">第〇三三</span><span class="t">回乡偶书</span><span class="d">贺知章 · 七绝 · 回乡 · 时间跨度</span></a>
-    <a class="card" href="lesson032.html"><span class="n">第〇三二</span><span class="t">鸟鸣涧</span><span class="d">王维 · 五绝 · 静境 · 以动写静</span></a>
-    <a class="card" href="lesson031.html"><span class="n">第〇三一</span><span class="t">古朗月行</span><span class="d">李白 · 五言 · 月 · 以喻写物</span></a>
-    <a class="card" href="lesson030.html"><span class="n">第〇三〇</span><span class="t">凉州词</span><span class="d">王之涣 · 七绝 · 边塞 · 全卷收口</span></a>
-    <a class="card" href="lesson029.html"><span class="n">第〇二九</span><span class="t">逢入京使</span><span class="d">岑参 · 七绝 · 思乡 · 无纸笔</span></a>
-    <a class="card" href="lesson028.html"><span class="n">第〇二八</span><span class="t">早发白帝城</span><span class="d">李白 · 七绝 · 行旅 · 写速度</span></a>
-    <a class="card" href="lesson027.html"><span class="n">第〇二七</span><span class="t">江畔独步寻花</span><span class="d">杜甫 · 七绝 · 数量与叠字</span></a>
-    <a class="card" href="lesson026.html"><span class="n">第〇二六</span><span class="t">绝句 · 迟日江山丽</span><span class="d">杜甫 · 五绝 · 首见香（鼻）</span></a>
-    <a class="card" href="lesson025.html"><span class="n">第〇二五</span><span class="t">黄鹤楼送孟浩然之广陵</span><span class="d">李白 · 七绝 · 送别 · 写看不见</span></a>
-    <a class="card" href="lesson024.html"><span class="n">第〇二四</span><span class="t">送元二使安西</span><span class="d">王维 · 七绝 · 送别 · 首见酒（舌）</span></a>
-    <a class="card" href="lesson023.html"><span class="n">第〇二三</span><span class="t">竹里馆</span><span class="d">王维 · 五绝 · 独处 · 自己发声</span></a>
-    <a class="card" href="lesson022.html"><span class="n">第〇二二</span><span class="t">望天门山</span><span class="d">李白 · 七绝 · 山水 · 动词链</span></a>
-    <a class="card" href="lesson021.html"><span class="n">第〇二一</span><span class="t">塞下曲</span><span class="d">卢纶 · 五绝 · 边塞 · 以物写寒</span></a>
-    <a class="card" href="lesson020.html"><span class="n">第〇二〇</span><span class="t">枫桥夜泊</span><span class="d">张继 · 七绝 · 主觉耳（钟声）</span></a>
-    <a class="card" href="lesson019.html"><span class="n">第〇一九</span><span class="t">赠汪伦</span><span class="d">李白 · 七绝 · 主觉耳（踏歌）</span></a>
-    <a class="card" href="lesson018.html"><span class="n">第〇一八</span><span class="t">九月九日忆山东兄弟</span><span class="d">王维 · 七绝 · 主觉意（思）</span></a>
-    <a class="card" href="lesson017.html"><span class="n">第〇一七</span><span class="t">游子吟</span><span class="d">孟郊 · 五言古诗 · 主觉手（缝）</span></a>
-    <a class="card" href="lesson016.html"><span class="n">第〇一六</span><span class="t">望庐山瀑布</span><span class="d">李白 · 七绝 · 主觉眼（高与白）</span></a>
-    <a class="card" href="lesson015.html"><span class="n">第〇一五</span><span class="t">咏柳</span><span class="d">贺知章 · 七绝 · 主觉眼（色与形）</span></a>
-    <a class="card" href="lesson014.html"><span class="n">第〇一四</span><span class="t">绝句</span><span class="d">杜甫 · 七绝 · 主觉耳（鸣）</span></a>
-    <a class="card" href="lesson013.html"><span class="n">第〇一三</span><span class="t">悯农</span><span class="d">李绅 · 五绝 · 主觉舌（盘中餐）</span></a>
-    <a class="card" href="lesson012.html"><span class="n">第〇一二</span><span class="t">登乐游原</span><span class="d">李商隐 · 五绝 · 主觉眼（夕阳）</span></a>
-    <a class="card" href="lesson011.html"><span class="n">第〇一一</span><span class="t">池上</span><span class="d">白居易 · 五绝 · 主觉眼（藏不住）</span></a>
-    <a class="card" href="lesson010.html"><span class="n">第〇一〇</span><span class="t">咏鹅</span><span class="d">骆宾王 · 三言起句 · 主觉耳（三声叫）</span></a>
-    <a class="card" href="lesson009.html"><span class="n">第〇〇九</span><span class="t">逢雪宿芙蓉山主人</span><span class="d">刘长卿 · 五绝 · 主觉耳（犬吠）</span></a>
-    <a class="card" href="lesson008.html"><span class="n">第〇〇八</span><span class="t">问刘十九</span><span class="d">白居易 · 五绝 · 主觉身（暖）</span></a>
-    <a class="card" href="lesson007.html"><span class="n">第〇〇七</span><span class="t">江雪</span><span class="d">柳宗元 · 五绝 · 主觉眼</span></a>
-    <a class="card" href="lesson006.html"><span class="n">第〇〇六</span><span class="t">寻隐者不遇</span><span class="d">贾岛 · 五绝 · 主觉耳</span></a>
-    <a class="card" href="lesson005.html"><span class="n">第〇〇五</span><span class="t">相思</span><span class="d">王维 · 五绝 · 主觉眼</span></a>
-    <a class="card" href="lesson004.html"><span class="n">第〇〇四</span><span class="t">鹿柴</span><span class="d">王维 · 五绝 · 主觉耳</span></a>
-    <a class="card" href="lesson003.html"><span class="n">第〇〇三</span><span class="t">登鹳雀楼</span><span class="d">王之涣 · 五绝 · 主觉眼</span></a>
-    <a class="card" href="lesson002.html"><span class="n">第〇〇二</span><span class="t">静夜思</span><span class="d">李白 · 五绝 · 主觉眼</span></a>
-    <a class="card" href="lesson001.html"><span class="n">第〇〇一</span><span class="t">春晓</span><span class="d">孟浩然 · 五绝 · 主觉耳</span></a>
+    <a class="card" data-band="gao" href="lesson099.html"><span class="n">第〇九九</span><span class="t">登幽州台歌</span><span class="d">陈子昂 · 古体 · 收卷 · 天地悠悠</span></a>
+    <a class="card" data-band="gao" href="lesson098.html"><span class="n">第〇九八</span><span class="t">剑客</span><span class="d">贾岛 · 五绝仄韵 · 十年一剑</span></a>
+    <a class="card" data-band="gao" href="lesson097.html"><span class="n">第〇九七</span><span class="t">巴女谣</span><span class="d">于鹄 · 七绝 · 民歌 · 记住那棵芭蕉</span></a>
+    <a class="card" data-band="gao" href="lesson096.html"><span class="n">第〇九六</span><span class="t">牧童</span><span class="d">吕岩 · 七绝 · 不脱蓑衣卧月明</span></a>
+    <a class="card" data-band="gao" href="lesson095.html"><span class="n">第〇九五</span><span class="t">溪居即事</span><span class="d">崔道融 · 七绝 · 一场小误会</span></a>
+    <a class="card" data-band="gao" href="lesson094.html"><span class="n">第〇九四</span><span class="t">雨晴</span><span class="d">王驾 · 七绝 · 翻案 · 春色在邻家</span></a>
+    <a class="card" data-band="gao" href="lesson093.html"><span class="n">第〇九三</span><span class="t">社日</span><span class="d">王驾 · 七绝 · 风俗 · 一村皆醉</span></a>
+    <a class="card" data-band="gao" href="lesson092.html"><span class="n">第〇九二</span><span class="t">小松</span><span class="d">杜荀鹤 · 七绝 · 咏物 · 长成才被看见</span></a>
+    <a class="card" data-band="gao" href="lesson091.html"><span class="n">第〇九一</span><span class="t">雪</span><span class="d">罗隐 · 五绝 · 翻案 · 瑞归谁</span></a>
+    <a class="card" data-band="gao" href="lesson090.html"><span class="n">第〇九〇</span><span class="t">蜂</span><span class="d">罗隐 · 七绝 · 咏物 · 一问到底</span></a>
+    <a class="card" data-band="gao" href="lesson089.html"><span class="n">第〇八九</span><span class="t">农家</span><span class="d">颜仁郁 · 七绝 · 悯农 · 谷非自生</span></a>
+    <a class="card" data-band="gao" href="lesson088.html"><span class="n">第〇八八</span><span class="t">钱塘湖春行</span><span class="d">白居易 · 七律 · 体例新项 · 白氏六课</span></a>
+    <a class="card" data-band="gao" href="lesson087.html"><span class="n">第〇八七</span><span class="t">夜雪</span><span class="d">白居易 · 五绝 · 白氏六课 · 全篇不写雪</span></a>
+    <a class="card" data-band="gao" href="lesson086.html"><span class="n">第〇八六</span><span class="t">村夜</span><span class="d">白居易 · 七绝 · 仄韵 · 白氏六课</span></a>
+    <a class="card" data-band="zhong" href="lesson085.html"><span class="n">第〇八五</span><span class="t">遗爱寺</span><span class="d">白居易 · 五绝 · 白氏六课 · 耳朵写的</span></a>
+    <a class="card" data-band="gao" href="lesson084.html"><span class="n">第〇八四</span><span class="t">白云泉</span><span class="d">白居易 · 七绝 · 白氏六课 · 与世无争</span></a>
+    <a class="card" data-band="gao" href="lesson083.html"><span class="n">第〇八三</span><span class="t">大林寺桃花</span><span class="d">白居易 · 七绝 · 白氏六课 · 春迟一步</span></a>
+    <a class="card" data-band="gao" href="lesson082.html"><span class="n">第〇八二</span><span class="t">菊花</span><span class="d">元稹 · 七绝 · 咏物 · 爱在最后</span></a>
+    <a class="card" data-band="gao" href="lesson081.html"><span class="n">第〇八一</span><span class="t">题菊花</span><span class="d">黄巢 · 七绝 · 咏物 · 气魄极大</span></a>
+    <a class="card" data-band="gao" href="lesson080.html"><span class="n">第〇八〇</span><span class="t">秋词</span><span class="d">刘禹锡 · 七绝 · 翻案 · 秋胜春朝</span></a>
+    <a class="card" data-band="gao" href="lesson079.html"><span class="n">第〇七九</span><span class="t">金缕衣</span><span class="d">杜秋娘 · 七绝 · 说理 · 惜时</span></a>
+    <a class="card" data-band="gao" href="lesson078.html"><span class="n">第〇七八</span><span class="t">晚春</span><span class="d">韩愈 · 七绝 · 万物抢时</span></a>
+    <a class="card" data-band="gao" href="lesson077.html"><span class="n">第〇七七</span><span class="t">春雪</span><span class="d">韩愈 · 七绝 · 拟人 · 雪作飞花</span></a>
+    <a class="card" data-band="gao" href="lesson076.html"><span class="n">第〇七六</span><span class="t">淮上与友人别</span><span class="d">郑谷 · 七绝 · 送别 · 各向天涯</span></a>
+    <a class="card" data-band="gao" href="lesson075.html"><span class="n">第〇七五</span><span class="t">使至塞上</span><span class="d">王维 · 五律 · 边塞 · 形状入诗</span></a>
+    <a class="card" data-band="gao" href="lesson074.html"><span class="n">第〇七四</span><span class="t">山居秋暝</span><span class="d">王维 · 五律 · 辋川 · 声色俱全</span></a>
+    <a class="card" data-band="gao" href="lesson073.html"><span class="n">第〇七三</span><span class="t">田园乐·其六</span><span class="d">王维 · 六绝 · 体例新项 · 六言</span></a>
+    <a class="card" data-band="gao" href="lesson072.html"><span class="n">第〇七二</span><span class="t">辛夷坞</span><span class="d">王维 · 五绝 · 辋川 · 花自开落</span></a>
+    <a class="card" data-band="gao" href="lesson071.html"><span class="n">第〇七一</span><span class="t">杂诗</span><span class="d">王维 · 五绝 · 乡思 · 只问寒梅</span></a>
+    <a class="card" data-band="gao" href="lesson070.html"><span class="n">第〇七〇</span><span class="t">送别</span><span class="d">王维 · 六句古体 · 三问三答</span></a>
+    <a class="card" data-band="gao" href="lesson069.html"><span class="n">第〇六九</span><span class="t">山中送别</span><span class="d">王维 · 五绝 · 送完之后</span></a>
+    <a class="card" data-band="gao" href="lesson068.html"><span class="n">第〇六八</span><span class="t">终南望余雪</span><span class="d">祖咏 · 五绝 · 意尽而止</span></a>
+    <a class="card" data-band="gao" href="lesson067.html"><span class="n">第〇六七</span><span class="t">塞下曲·其三</span><span class="d">卢纶 · 五绝 · 大雪满弓刀</span></a>
+    <a class="card" data-band="gao" href="lesson066.html"><span class="n">第〇六六</span><span class="t">从军行</span><span class="d">王昌龄 · 七绝 · 三景一志</span></a>
+    <a class="card" data-band="gao" href="lesson065.html"><span class="n">第〇六五</span><span class="t">凉州词</span><span class="d">王翰 · 七绝 · 以醉写痛</span></a>
+    <a class="card" data-band="gao" href="lesson064.html"><span class="n">第〇六四</span><span class="t">题都城南庄</span><span class="d">崔护 · 七绝 · 今昔 · 桃花依旧</span></a>
+    <a class="card" data-band="gao" href="lesson063.html"><span class="n">第〇六三</span><span class="t">春望</span><span class="d">杜甫 · 五律 · 家国 · 草木深</span></a>
+    <a class="card" data-band="gao" href="lesson062.html"><span class="n">第〇六二</span><span class="t">绝句·江碧鸟逾白</span><span class="d">杜甫 · 五绝 · 四色 · 以乐景写哀</span></a>
+    <a class="card" data-band="gao" href="lesson061.html"><span class="n">第〇六一</span><span class="t">望岳</span><span class="d">杜甫 · 五律 · 登临 · 会当凌绝顶</span></a>
+    <a class="card" data-band="gao" href="lesson060.html"><span class="n">第〇六〇</span><span class="t">浪淘沙</span><span class="d">刘禹锡 · 七绝 · 气象 · 直上银河</span></a>
+    <a class="card" data-band="gao" href="lesson059.html"><span class="n">第〇五九</span><span class="t">竹枝词</span><span class="d">刘禹锡 · 七绝 · 民歌 · 双关晴情</span></a>
+    <a class="card" data-band="gao" href="lesson058.html"><span class="n">第〇五八</span><span class="t">秋思</span><span class="d">张籍 · 七绝 · 乡愁 · 又开封</span></a>
+    <a class="card" data-band="gao" href="lesson057.html"><span class="n">第〇五七</span><span class="t">乌衣巷</span><span class="d">刘禹锡 · 七绝 · 怀古 · 燕子认旧家</span></a>
+    <a class="card" data-band="zhong" href="lesson056.html"><span class="n">第〇五六</span><span class="t">独坐敬亭山</span><span class="d">李白 · 五绝 · 山水 · 以山为友</span></a>
+    <a class="card" data-band="zhong" href="lesson055.html"><span class="n">第〇五五</span><span class="t">宿建德江</span><span class="d">孟浩然 · 五绝 · 羁旅 · 月近人</span></a>
+    <a class="card" data-band="zhong" href="lesson054.html"><span class="n">第〇五四</span><span class="t">马诗</span><span class="d">李贺 · 五绝 · 咏物寄志 · 以马喻人</span></a>
+    <a class="card" data-band="zhong" href="lesson053.html"><span class="n">第〇五三</span><span class="t">秋浦歌</span><span class="d">李白 · 五绝 · 夸张 · 问而不答</span></a>
+    <a class="card" data-band="zhong" href="lesson052.html"><span class="n">第〇五二</span><span class="t">早春呈水部张十八员外</span><span class="d">韩愈 · 七绝 · 观察 · 近却无</span></a>
+    <a class="card" data-band="zhong" href="lesson051.html"><span class="n">第〇五一</span><span class="t">秋夕</span><span class="d">杜牧 · 七绝 · 冷暖字眼 · 扑流萤</span></a>
+    <a class="card" data-band="zhong" href="lesson050.html"><span class="n">第〇五〇</span><span class="t">送杜少府之任蜀州</span><span class="d">王勃 · 五律 · 送别 · 五十课成卷</span></a>
+    <a class="card" data-band="zhong" href="lesson049.html"><span class="n">第〇四九</span><span class="t">滁州西涧</span><span class="d">韦应物 · 七绝 · 无人之境 · 舟自横</span></a>
+    <a class="card" data-band="zhong" href="lesson048.html"><span class="n">第〇四八</span><span class="t">芙蓉楼送辛渐</span><span class="d">王昌龄 · 七绝 · 送别 · 冰心玉壶</span></a>
+    <a class="card" data-band="zhong" href="lesson047.html"><span class="n">第〇四七</span><span class="t">望洞庭</span><span class="d">刘禹锡 · 七绝 · 比喻 · 大小互换</span></a>
+    <a class="card" data-band="zhong" href="lesson046.html"><span class="n">第〇四六</span><span class="t">幼女词</span><span class="d">施肩吾 · 五绝 · 小儿 · 仄韵首课</span></a>
+    <a class="card" data-band="zhong" href="lesson045.html"><span class="n">第〇四五</span><span class="t">春夜洛城闻笛</span><span class="d">李白 · 七绝 · 闻声 · 听觉主场</span></a>
+    <a class="card" data-band="zhong" href="lesson044.html"><span class="n">第〇四四</span><span class="t">过故人庄</span><span class="d">孟浩然 · 五律 · 访友 · 田园</span></a>
+    <a class="card" data-band="zhong" href="lesson043.html"><span class="n">第〇四三</span><span class="t">渡汉江</span><span class="d">宋之问 · 五绝 · 回乡 · 不敢问</span></a>
+    <a class="card" data-band="zhong" href="lesson042.html"><span class="n">第〇四二</span><span class="t">小儿垂钓</span><span class="d">胡令能 · 七绝 · 童趣 · 孩子主角</span></a>
+    <a class="card" data-band="zhong" href="lesson041.html"><span class="n">第〇四一</span><span class="t">风</span><span class="d">李峤 · 五绝 · 咏物 · 不犯题</span></a>
+    <a class="card" data-band="zhong" href="lesson040.html"><span class="n">第〇四〇</span><span class="t">出塞</span><span class="d">王昌龄 · 七绝 · 边塞 · 时空</span></a>
+    <a class="card" data-band="zhong" href="lesson039.html"><span class="n">第〇三九</span><span class="t">江南春</span><span class="d">杜牧 · 七绝 · 江南 · 数量虚指</span></a>
+    <a class="card" data-band="zhong" href="lesson038.html"><span class="n">第〇三八</span><span class="t">清明</span><span class="d">杜牧 · 七绝 · 节令 · 问而不答</span></a>
+    <a class="card" data-band="zhong" href="lesson037.html"><span class="n">第〇三七</span><span class="t">山行</span><span class="d">杜牧 · 七绝 · 秋山 · 比较</span></a>
+    <a class="card" data-band="zhong" href="lesson036.html"><span class="n">第〇三六</span><span class="t">暮江吟</span><span class="d">白居易 · 七绝 · 江景 · 对比色</span></a>
+    <a class="card" data-band="zhong" href="lesson035.html"><span class="n">第〇三五</span><span class="t">赋得古原草送别</span><span class="d">白居易 · 五言 · 草木 · 生命循环</span></a>
+    <a class="card" data-band="zhong" href="lesson034.html"><span class="n">第〇三四</span><span class="t">春夜喜雨</span><span class="d">杜甫 · 五律 · 春雨 · 首见无声</span></a>
+    <a class="card" data-band="zhong" href="lesson033.html"><span class="n">第〇三三</span><span class="t">回乡偶书</span><span class="d">贺知章 · 七绝 · 回乡 · 时间跨度</span></a>
+    <a class="card" data-band="zhong" href="lesson032.html"><span class="n">第〇三二</span><span class="t">鸟鸣涧</span><span class="d">王维 · 五绝 · 静境 · 以动写静</span></a>
+    <a class="card" data-band="zhong" href="lesson031.html"><span class="n">第〇三一</span><span class="t">古朗月行</span><span class="d">李白 · 五言 · 月 · 以喻写物</span></a>
+    <a class="card" data-band="zhong" href="lesson030.html"><span class="n">第〇三〇</span><span class="t">凉州词</span><span class="d">王之涣 · 七绝 · 边塞 · 全卷收口</span></a>
+    <a class="card" data-band="zhong" href="lesson029.html"><span class="n">第〇二九</span><span class="t">逢入京使</span><span class="d">岑参 · 七绝 · 思乡 · 无纸笔</span></a>
+    <a class="card" data-band="zhong" href="lesson028.html"><span class="n">第〇二八</span><span class="t">早发白帝城</span><span class="d">李白 · 七绝 · 行旅 · 写速度</span></a>
+    <a class="card" data-band="zhong" href="lesson027.html"><span class="n">第〇二七</span><span class="t">江畔独步寻花</span><span class="d">杜甫 · 七绝 · 数量与叠字</span></a>
+    <a class="card" data-band="zhong" href="lesson026.html"><span class="n">第〇二六</span><span class="t">绝句 · 迟日江山丽</span><span class="d">杜甫 · 五绝 · 首见香（鼻）</span></a>
+    <a class="card" data-band="zhong" href="lesson025.html"><span class="n">第〇二五</span><span class="t">黄鹤楼送孟浩然之广陵</span><span class="d">李白 · 七绝 · 送别 · 写看不见</span></a>
+    <a class="card" data-band="zhong" href="lesson024.html"><span class="n">第〇二四</span><span class="t">送元二使安西</span><span class="d">王维 · 七绝 · 送别 · 首见酒（舌）</span></a>
+    <a class="card" data-band="zhong" href="lesson023.html"><span class="n">第〇二三</span><span class="t">竹里馆</span><span class="d">王维 · 五绝 · 独处 · 自己发声</span></a>
+    <a class="card" data-band="zhong" href="lesson022.html"><span class="n">第〇二二</span><span class="t">望天门山</span><span class="d">李白 · 七绝 · 山水 · 动词链</span></a>
+    <a class="card" data-band="zhong" href="lesson021.html"><span class="n">第〇二一</span><span class="t">塞下曲</span><span class="d">卢纶 · 五绝 · 边塞 · 以物写寒</span></a>
+    <a class="card" data-band="zhong" href="lesson020.html"><span class="n">第〇二〇</span><span class="t">枫桥夜泊</span><span class="d">张继 · 七绝 · 主觉耳（钟声）</span></a>
+    <a class="card" data-band="zhong" href="lesson019.html"><span class="n">第〇一九</span><span class="t">赠汪伦</span><span class="d">李白 · 七绝 · 主觉耳（踏歌）</span></a>
+    <a class="card" data-band="zhong" href="lesson018.html"><span class="n">第〇一八</span><span class="t">九月九日忆山东兄弟</span><span class="d">王维 · 七绝 · 主觉意（思）</span></a>
+    <a class="card" data-band="zhong" href="lesson017.html"><span class="n">第〇一七</span><span class="t">游子吟</span><span class="d">孟郊 · 五言古诗 · 主觉手（缝）</span></a>
+    <a class="card" data-band="zhong" href="lesson016.html"><span class="n">第〇一六</span><span class="t">望庐山瀑布</span><span class="d">李白 · 七绝 · 主觉眼（高与白）</span></a>
+    <a class="card" data-band="zhong" href="lesson015.html"><span class="n">第〇一五</span><span class="t">咏柳</span><span class="d">贺知章 · 七绝 · 主觉眼（色与形）</span></a>
+    <a class="card" data-band="zhong" href="lesson014.html"><span class="n">第〇一四</span><span class="t">绝句</span><span class="d">杜甫 · 七绝 · 主觉耳（鸣）</span></a>
+    <a class="card" data-band="zhong" href="lesson013.html"><span class="n">第〇一三</span><span class="t">悯农</span><span class="d">李绅 · 五绝 · 主觉舌（盘中餐）</span></a>
+    <a class="card" data-band="zhong" href="lesson012.html"><span class="n">第〇一二</span><span class="t">登乐游原</span><span class="d">李商隐 · 五绝 · 主觉眼（夕阳）</span></a>
+    <a class="card" data-band="zhong" href="lesson011.html"><span class="n">第〇一一</span><span class="t">池上</span><span class="d">白居易 · 五绝 · 主觉眼（藏不住）</span></a>
+    <a class="card" data-band="zhong" href="lesson010.html"><span class="n">第〇一〇</span><span class="t">咏鹅</span><span class="d">骆宾王 · 三言起句 · 主觉耳（三声叫）</span></a>
+    <a class="card" data-band="zhong" href="lesson009.html"><span class="n">第〇〇九</span><span class="t">逢雪宿芙蓉山主人</span><span class="d">刘长卿 · 五绝 · 主觉耳（犬吠）</span></a>
+    <a class="card" data-band="zhong" href="lesson008.html"><span class="n">第〇〇八</span><span class="t">问刘十九</span><span class="d">白居易 · 五绝 · 主觉身（暖）</span></a>
+    <a class="card" data-band="zhong" href="lesson007.html"><span class="n">第〇〇七</span><span class="t">江雪</span><span class="d">柳宗元 · 五绝 · 主觉眼</span></a>
+    <a class="card" data-band="zhong" href="lesson006.html"><span class="n">第〇〇六</span><span class="t">寻隐者不遇</span><span class="d">贾岛 · 五绝 · 主觉耳</span></a>
+    <a class="card" data-band="chu" href="lesson005.html"><span class="n">第〇〇五</span><span class="t">相思</span><span class="d">王维 · 五绝 · 主觉眼</span></a>
+    <a class="card" data-band="chu" href="lesson004.html"><span class="n">第〇〇四</span><span class="t">鹿柴</span><span class="d">王维 · 五绝 · 主觉耳</span></a>
+    <a class="card" data-band="chu" href="lesson003.html"><span class="n">第〇〇三</span><span class="t">登鹳雀楼</span><span class="d">王之涣 · 五绝 · 主觉眼</span></a>
+    <a class="card" data-band="chu" href="lesson002.html"><span class="n">第〇〇二</span><span class="t">静夜思</span><span class="d">李白 · 五绝 · 主觉眼</span></a>
+    <a class="card" data-band="chu" href="lesson001.html"><span class="n">第〇〇一</span><span class="t">春晓</span><span class="d">孟浩然 · 五绝 · 主觉耳</span></a>
   </div>
 
   <h2>开蒙次序</h2>
@@ -221,5 +233,25 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:14px;
 
   <footer><span>润泽（润泽博士）· 道可道开源出版工程</span><span>CC BY-NC-SA 4.0</span></footer>
 </div>
+
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('button.chip')),
+      cards=[].slice.call(document.querySelectorAll('a.card[data-band]')),
+      note=document.getElementById('filterNote');
+  function apply(btn){
+    var band=btn.dataset.band, n=0;
+    chips.forEach(function(c){c.classList.toggle('on', c===btn);});
+    cards.forEach(function(a){var ok=(band==='all'||a.dataset.band===band);a.hidden=!ok;if(ok)n++;});
+    if(note){note.hidden=(band==='all');
+      note.textContent = band==='all' ? '' : btn.textContent.replace(' · '+n+' 首','')+'：以下 '+n+' 首，按每课标注年龄归段。';}
+    var box=document.getElementById('lessons');
+    if(box && band!=='all') box.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  chips.forEach(function(x){x.addEventListener('click',function(){apply(x);});});
+  var h=(location.hash||'').replace('#','');
+  if(h){var t=chips.filter(function(c){return c.dataset.band===h;})[0]; if(t) apply(t);}
+})();
+</script>
 </body>
 </html>
