@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="盘字字源图：皿与旋转">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">盘 · 一 只 盛 东 西 的 皿</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <path class="bronze" d="M170 280 L330 280 L310 360 L190 360 Z"/>
+  <path class="ink" d="M160 280 L340 280" stroke-width="6"/>
+  <ellipse cx="250" cy="272" rx="62" ry="16" fill="#f7f4ec" stroke="#1f2328" stroke-width="4"/>
+  <circle cx="228" cy="266" r="9" fill="#1f2328" opacity="0.55"/>
+  <circle cx="262" cy="262" r="7" fill="#1f2328" opacity="0.55"/>
+  <path class="ink" d="M250 238 a26 26 0 1 1 26 26" stroke="#9b2d20" stroke-width="3" stroke-dasharray="7 6"/>
+  <text class="lab" x="250" y="440" text-anchor="middle">一只浅口器皿，盛着东西转着端上来</text>
+  <text class="lab" x="250" y="468" text-anchor="middle">白玉盘，就是一只白玉的浅盘</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">盘</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">盤：般（旋）＋ 皿（器）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">盤 ＝ 皿 ＋ 般 ： 端 着 转 ， 就 是 盘 。</text>
+  <text class="cap2" x="60" y="584">「 呼 作 白 玉 盘 」 ： 小 孩 把 月 亮 当 盘 子 。</text>
+  <text class="cap2" x="60" y="644">盘 与 镜 都 是 猜 想 ， 不 是 定 义 。</text>
+  <text class="cap2" x="60" y="680">教 法 ： 让 孩 子 说 三 个 「 月 亮 像 什 么 」 。</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="润字字源图：水渗入">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">润 · 水 渗 进 土 里</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <path class="ink" d="M180 200 L300 200 L300 360 L180 360 Z" stroke-width="3" opacity="0.35"/>
+  <path class="bronze" d="M180 360 L300 360 L320 400 L160 400 Z"/>
+  <g stroke="#1f2328" stroke-width="3.2" fill="none">
+    <path d="M210 210 C206 240 214 262 210 286"/>
+    <path d="M250 206 C246 238 254 260 250 288"/>
+    <path d="M288 212 C284 242 292 264 288 290"/>
+  </g>
+  <g fill="#9b2d20" opacity="0.75">
+    <circle cx="210" cy="300" r="6"/><circle cx="250" cy="302" r="6"/><circle cx="288" cy="304" r="6"/>
+  </g>
+  <text class="lab" x="250" y="440" text-anchor="middle">水一点一点往下渗，土慢慢湿透</text>
+  <text class="lab" x="250" y="468" text-anchor="middle">不响，也不急，这才叫润</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">润</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">润：氵 ＋ 閏（门里透进来）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">润 从 水 ： 水 渗 进 去 ， 把 干 的 浸 透 。</text>
+  <text class="cap2" x="60" y="584">不 是 泼 ， 是 渗 — — 所 以 叫 「 润 」 。</text>
+  <text class="cap2" x="60" y="644">「 润 物 细 无 声 」 ： 雨 小 到 听 不 见 。</text>
+  <text class="cap2" x="60" y="680">教 法 ： 摸 一 摸 浇 过 水 的 花 盆 与 干 的 。</text>
+</svg>

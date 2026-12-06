@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="露字字源图：雨与路">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">露 · 草 尖 上 的 水</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <g stroke="#1f2328" stroke-width="3" fill="none" opacity="0.85">
+    <path d="M180 180 L180 206"/><path d="M220 172 L220 200"/><path d="M260 180 L260 206"/>
+    <path d="M300 172 L300 200"/><path d="M340 180 L340 206"/>
+  </g>
+  <path class="ink" d="M158 222 L362 222" stroke-width="5"/>
+  <path class="ink" d="M250 300 C250 300 236 330 236 344 C236 356 242 364 250 364 C258 364 264 356 264 344 C264 330 250 300 250 300 Z" fill="#e6ddc8" stroke-width="3.4"/>
+  <path class="ink" d="M170 400 L330 400" stroke-width="4" stroke-dasharray="16 10" opacity="0.6"/>
+  <text class="lab" x="250" y="450" text-anchor="middle">天上下来的水，落在草叶尖上</text>
+  <text class="lab" x="250" y="478" text-anchor="middle">一颗一颗，像珠子</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">露</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">露：雨（天上水）＋ 路（在路上）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">露 ＝ 雨 ＋ 路 （ 声 ） ： 夜 里 水 气 落 草 上 。</text>
+  <text class="cap2" x="60" y="584">「 露 似 真 珠 月 似 弓 」 ： 一 句 两 喻 。</text>
+  <text class="cap2" x="60" y="644">真 珠 即 珍 珠 ； 弓 是 弯 的 那 个 弓 。</text>
+  <text class="cap2" x="60" y="680">教 法 ： 清 早 看 一 颗 露 珠 里 的 天 光 。</text>
+</svg>

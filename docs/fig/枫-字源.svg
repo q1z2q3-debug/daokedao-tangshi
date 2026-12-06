@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="枫字字源图：木与风">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">枫 · 风 里 的 树</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <path class="ink" d="M250 390 L250 240" stroke-width="7"/>
+  <g fill="#9b2d20" opacity="0.85">
+    <path d="M250 240 L214 216 L222 236 L196 234 L220 250 L204 268 L232 262 L238 288 L250 264 L262 288 L268 262 L296 268 L280 250 L304 234 L278 236 L286 216 Z"/>
+  </g>
+  <g stroke="#1f2328" stroke-width="3" fill="none" opacity="0.7">
+    <path d="M330 200 C300 220 306 250 282 262"/>
+    <path d="M340 300 C312 300 316 330 292 336"/>
+  </g>
+  <path class="ink" d="M180 392 L320 392" stroke-width="4"/>
+  <text class="lab" x="250" y="440" text-anchor="middle">一棵树，叶子像张开的手掌</text>
+  <text class="lab" x="250" y="468" text-anchor="middle">到了秋霜，它先红</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">枫</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">楓：木 ＋ 風（声）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">楓 ＝ 木 ＋ 風 （ 声 ） ： 风 里 的 树 。</text>
+  <text class="cap2" x="60" y="584">「 停 车 坐 爱 枫 林 晚 」 ： 坐 是 「 因 为 」 。</text>
+  <text class="cap2" x="60" y="644">「 红 于 二 月 花 」 ： 于 ＝ 比 ， 秋 压 春 。</text>
+  <text class="cap2" x="60" y="680">教 法 ： 红 叶 与 春 花 并 排 ， 比 一 比 谁 红 。</text>
+</svg>

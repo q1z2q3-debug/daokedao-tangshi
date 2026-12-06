@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="魂字字源图：云与鬼">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">魂 · 一 缕 会 走 的 气</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <path class="ink" d="M196 236 C196 206 226 196 246 208 C262 194 296 200 300 226 C324 228 328 258 306 264" stroke-width="4" opacity="0.9"/>
+  <circle cx="250" cy="300" r="16" class="bronze"/>
+  <path class="ink" d="M250 320 L250 366" stroke-width="5"/>
+  <path class="ink" d="M250 336 L226 356 M250 336 L274 356" stroke-width="4"/>
+  <path class="ink" d="M250 366 L234 400 M250 366 L266 400" stroke-width="4"/>
+  <path class="ink" d="M250 268 C242 254 258 244 250 232" stroke="#9b2d20" stroke-width="3" stroke-dasharray="6 5"/>
+  <text class="lab" x="250" y="446" text-anchor="middle">一缕气从人身上升起来，看不见抓不住</text>
+  <text class="lab" x="250" y="474" text-anchor="middle">古人把这个叫魂</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">魂</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">魂：云（气）＋ 鬼（形）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">魂 ＝ 云 （ 声 ） ＋ 鬼 ： 一 缕 会 走 的 气 。</text>
+  <text class="cap2" x="60" y="584">「 欲 断 魂 」 ： 欲 是 快 要 ， 还 没 断 。</text>
+  <text class="cap2" x="60" y="644">细 雨 、 远 路 、 心 里 有 人 ， 才 会 如 此 。</text>
+  <text class="cap2" x="60" y="680">教 法 ： 只 讲 累 到 快 撑 不 住 ， 不 讲 鬼 。</text>
+</svg>

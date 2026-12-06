@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="旗字字源图：旗杆与飘带">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">旗 · 一 块 布 挂 在 杆 上</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <path class="ink" d="M200 170 L200 400" stroke-width="7"/>
+  <path class="ink" d="M200 176 L318 176 L318 268 L200 268" stroke-width="4" fill="#e6ddc8"/>
+  <path class="ink" d="M318 176 C336 200 330 240 318 268" stroke-width="4"/>
+  <path class="red" d="M214 300 q10 8 0 16 q10 8 0 16" stroke="#9b2d20" stroke-width="3" fill="none"/>
+  <circle cx="196" cy="164" r="7" fill="#9b2d20"/>
+  <text class="lab" x="250" y="446" text-anchor="middle">一根杆，一块布，风一吹就动</text>
+  <text class="lab" x="250" y="474" text-anchor="middle">酒家门口挂的，就是酒旗</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">旗</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">旗：方（旗杆飘带）＋ 其（声）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">旗 ＝ 杆 上 的 飘 带 ＋ 其 （ 声 ） 。</text>
+  <text class="cap2" x="60" y="584">「 水 村 山 郭 酒 旗 风 」 ： 酒 旗 是 招 子 。</text>
+  <text class="cap2" x="60" y="644">七 字 六 样 景 ， 密 而 不 乱 。</text>
+  <text class="cap2" x="60" y="680">教 法 ： 让 孩 子 数 一 句 里 有 几 样 东 西 。</text>
+</svg>
