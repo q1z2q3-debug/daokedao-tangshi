@@ -8,7 +8,7 @@
       .thin{fill:none;stroke:#a89e8c;stroke-width:2}
     </style></defs>
 <rect class="paper" width="1000" height="700"/>
-  <text class="cap" x="60" y="64" font-size="26" text-anchor="start" letter-spacing="4">折 · 折 断 · 摘</text>
+  <text class="cap" x="60" y="64" font-size="26" text-anchor="start" letter-spacing="4">折 · 折 断</text>
   <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
   <rect x="92" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
   <text class="glyph" x="150" y="250" font-size="64" text-anchor="middle">扌</text>
@@ -20,7 +20,7 @@
   <text class="lab" x="600" y="250" font-size="54" text-anchor="middle">＝</text>
   <text class="glyph" x="800" y="370" font-size="210" text-anchor="middle">折</text>
   <text class="cap2" x="60" y="548" font-size="20" text-anchor="start" letter-spacing="1.5">折从手，斤声：本义是折断。</text>
-  <text class="cap2" x="60" y="584" font-size="20" text-anchor="start" letter-spacing="1.5">引申为摘取、弯曲。</text>
-  <text class="cap2" x="60" y="644" font-size="20" text-anchor="start" letter-spacing="1.5">两个“折”字，前一个是机会，后一个是空。</text>
-  <text class="cap2" x="60" y="680" font-size="20" text-anchor="start" letter-spacing="1.5">同字重复，意思全变了。</text>
+  <text class="cap2" x="60" y="584" font-size="20" text-anchor="start" letter-spacing="1.5">“折竹声”：竹子被雪压断。</text>
+  <text class="cap2" x="60" y="644" font-size="20" text-anchor="start" letter-spacing="1.5">声音是证据：雪有多重，听得出。</text>
+  <text class="cap2" x="60" y="680" font-size="20" text-anchor="start" letter-spacing="1.5">一个字，把“重”变成了声响。</text>
 </svg>

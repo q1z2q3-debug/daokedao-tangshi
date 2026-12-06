@@ -12,7 +12,7 @@
   <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
   <rect x="92" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
   <text class="glyph" x="150" y="250" font-size="64" text-anchor="middle">户</text>
-  <text class="lab" x="150" y="322" font-size="18" text-anchor="middle" letter-spacing="1">单扇门</text>
+  <text class="lab" x="150" y="322" font-size="18" text-anchor="middle" letter-spacing="1">门</text>
   <text class="lab" x="240.0" y="248" font-size="30" text-anchor="middle">＋</text>
   <rect x="272" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
   <text class="glyph" x="330" y="250" font-size="64" text-anchor="middle">非</text>
@@ -20,7 +20,7 @@
   <text class="lab" x="600" y="250" font-size="54" text-anchor="middle">＝</text>
   <text class="glyph" x="800" y="370" font-size="210" text-anchor="middle">扉</text>
   <text class="cap2" x="60" y="548" font-size="20" text-anchor="start" letter-spacing="1.5">扉从户，非声：门扇。</text>
-  <text class="cap2" x="60" y="584" font-size="20" text-anchor="start" letter-spacing="1.5">柴扉：柴木做的门，指简朴居所。</text>
-  <text class="cap2" x="60" y="644" font-size="20" text-anchor="start" letter-spacing="1.5">“掩柴扉”三字，一关就是与世相隔。</text>
-  <text class="cap2" x="60" y="680" font-size="20" text-anchor="start" letter-spacing="1.5">山居的门，本来就轻。</text>
+  <text class="cap2" x="60" y="584" font-size="20" text-anchor="start" letter-spacing="1.5">“半掩扉”：门半开着。</text>
+  <text class="cap2" x="60" y="644" font-size="20" text-anchor="start" letter-spacing="1.5">门不闭户，是最实在的太平。</text>
+  <text class="cap2" x="60" y="680" font-size="20" text-anchor="start" letter-spacing="1.5">两个字，把日子的安稳写尽了。</text>
 </svg>
