@@ -48,9 +48,9 @@ jobs:
           ./gradlew assembleDebug --no-daemon --stacktrace
 
       - name: Package artifact
-        run: cp dist/apk-tangshi/app/build/outputs/apk/debug/app-debug.apk "daokedao-tangshi-v1.7.5.apk"
+        run: cp dist/apk-tangshi/app/build/outputs/apk/debug/app-debug.apk "daokedao-tangshi-v1.7.6.apk"
 
       - uses: actions/upload-artifact@v4
         with:
           name: daokedao-tangshi-apk
-          path: daokedao-tangshi-v1.7.5.apk
+          path: daokedao-tangshi-v1.7.6.apk

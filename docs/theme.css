@@ -204,9 +204,10 @@ p { margin: 0 0 14px; }
 .par td {
   border: 0; border-bottom: 1px solid var(--line2);
   padding: 12px 10px 12px 0; vertical-align: top;
-  word-break: break-word; overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
-.par td.k { color: var(--red); white-space: normal; }
+.par td.k { color: var(--red); }
+
 .par tr:last-child td { border-bottom: 0; }
 
 /* 字源小卡 */
@@ -236,6 +237,29 @@ footer {
   .tabs button { font-size: 15px; letter-spacing: .06em; }
   .par table { font-size: 14.5px; }
   .par td, .par th { padding-right: 8px; }
+
+  /* 窄屏：三栏参照表改为「标签 + 细目」的竖排，不再挤成两字一行 */
+  .par table, .par tbody, .par tr, .par td { display: block; }
+  .par thead { display: none; }
+  .par table { margin: 4px 0 16px; }
+  .par tr {
+    padding: 12px 0 11px !important;
+    border-bottom: 1px solid var(--line2) !important;
+  }
+  .par tr:last-child { border-bottom: 0; }
+  .par td {
+    border: 0 !important; padding: 0 !important;
+    font-size: 15.5px; line-height: 1.8;
+  }
+  .par td:first-child {
+    font-family: var(--sans) !important;
+    font-size: 13px !important; letter-spacing: .1em;
+    color: #8A5A52 !important;
+    margin: 0 0 3px;
+  }
+  .par td.k { color: #8A5A52; }
+  .par tr > td:nth-child(n+2) { color: #37312A; }
+  .par tr > td:nth-child(3) { color: var(--ink2); }
 }
 
 /* ============ 首页 ============ */

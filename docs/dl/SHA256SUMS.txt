@@ -2,3 +2,4 @@
 6b34463e132b0bce9eef7892a256832f1f80ecbb74633a3ac264e07e7b7029d9  daokedao-tangshi-v1.7.3.apk
 f9e1ea52ed52c2e3c8fee230f819e7885b152a1f32b2cdc003bac70e2f94bbd4  daokedao-tangshi-v1.7.4.apk
 2bff9df21dca8db1a059d09aca48f2cbb324ac6bb13db8179b43b15ccd0962eb  daokedao-tangshi-v1.7.5.apk
+e25be959f1a554eecb23d87ec76a65e77f8b84d4e3a9d7fa4f8b7de4d3096e05  daokedao-tangshi-v1.7.6.apk
