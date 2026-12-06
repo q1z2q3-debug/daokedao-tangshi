@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="庄字字源图：屋与田土">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">庄 · 一 片 屋 子 连 着 地</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <path class="ink" d="M170 250 L250 190 L330 250" stroke-width="6"/>
+  <path class="ink" d="M186 250 L186 340 L314 340 L314 250" stroke-width="5"/>
+  <path class="bronze" d="M206 340 L206 396 L294 396 L294 340 Z"/>
+  <path class="ink" d="M168 404 L332 404" stroke-width="4"/>
+  <path class="ink" d="M300 218 L300 268" stroke-width="4" opacity="0.6"/>
+  <text class="lab" x="250" y="452" text-anchor="middle">屋子里有人住，屋外有地可种</text>
+  <text class="lab" x="250" y="480" text-anchor="middle">这样的地方，叫庄</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">庄</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">庄：广（屋）＋ 土（地）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">莊 本 指 草 木 茂 盛 的 田 庄 。</text>
+  <text class="cap2" x="60" y="584">「 过 」 是 访 问 ， 不 是 经 过 。</text>
+  <text class="cap2" x="60" y="644">「 故 人 」 是 老 朋 友 ， 不 是 亡 人 。</text>
+  <text class="cap2" x="60" y="680">教 法 ： 讲 一 讲 去 过 的 农 家 院 子 。</text>
+</svg>

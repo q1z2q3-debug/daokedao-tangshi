@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="怯字字源图：心与退">
+  <defs><style>
+      .paper{fill:#f7f4ec}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .red{fill:#9b2d20;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
+      .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .ink{fill:none;stroke:#1f2328;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+      .bronze{fill:#e6ddc8;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}
+  </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64">怯 · 心 往 后 退 一 步</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <path class="ink" d="M232 300 C206 262 168 274 168 306 C168 340 214 368 238 392 C262 368 306 340 306 306 C306 274 268 262 242 300" fill="#e6ddc8" stroke-width="4"/>
+  <circle cx="356" cy="272" r="13" class="bronze"/>
+  <path class="ink" d="M356 288 L356 330" stroke-width="4"/>
+  <path class="ink" d="M356 330 L338 370 M356 330 L374 370" stroke-width="4"/>
+  <path class="ink" d="M356 302 L338 320 M356 302 L374 320" stroke-width="3.4"/>
+  <path class="ink" d="M336 232 C312 216 296 214 278 220" stroke="#9b2d20" stroke-width="3" stroke-dasharray="7 6"/>
+  <text class="lab" x="250" y="452" text-anchor="middle">心里一紧，脚就往后退</text>
+  <text class="lab" x="250" y="480" text-anchor="middle">近乡情更怯，就是这个不敢</text>
+  <text class="red" x="470" y="330" font-size="46" text-anchor="middle">＝</text>
+  <text class="glyph" x="742" y="352" font-size="190" text-anchor="middle">怯</text>
+  <text class="lab" x="742" y="410" text-anchor="middle">怯：忄（心）＋ 去（退开）</text>
+  <line class="thin" x1="60" y1="510" x2="940" y2="510"/>
+  <text class="cap2" x="60" y="548">怯 ： 心 往 后 退 一 步 ， 就 是 怯 。</text>
+  <text class="cap2" x="60" y="584">「 近 乡 情 更 怯 」 ： 越 近 家 乡 越 怕 。</text>
+  <text class="cap2" x="60" y="644">怕 什 么 ？ 怕 听 到 坏 消 息 。</text>
+  <text class="cap2" x="60" y="680">教 法 ： 成 绩 快 出 时 ， 想 知 道 还 是 怕 ？</text>
+</svg>
