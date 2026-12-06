@@ -1,42 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="霜字字源图：雨下加相，是为霜">
-  <defs>
-    <style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="霜字字源图">
+<defs><style>
       .paper{fill:#f7f4ec}
-      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC","Source Han Serif SC",serif}
-      .red{fill:#9b2d20}
-      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:21px;letter-spacing:2px}
+      .glyph{fill:#1f2328;font-family:"Noto Serif CJK SC","Songti SC",serif}
+      .lab{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
       .cap{fill:#2b2f36;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:26px;letter-spacing:4px}
-      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:20px;letter-spacing:2px}
-      .op{fill:#9b2d20;font-family:"Noto Serif CJK SC",serif;font-size:56px}
-    </style>
-  </defs>
-
-  <rect class="paper" x="0" y="0" width="1000" height="640"/>
-
-  <g stroke="#c9bfa9" stroke-width="1.4" fill="none" opacity="0.5">
-    <rect x="60" y="64" width="880" height="366"/>
-    <line x1="500" y1="64" x2="500" y2="430"/>
-  </g>
-
-  <!-- 一、雨 -->
-  <text class="glyph" x="170" y="306" font-size="176" text-anchor="middle">雨</text>
-  <text class="lab" x="170" y="366" text-anchor="middle">天 上 的 水 氣</text>
-
-  <text class="op" x="300" y="272" text-anchor="middle">+</text>
-
-  <!-- 二、相 -->
-  <text class="glyph" x="420" y="306" font-size="150" text-anchor="middle">相</text>
-  <text class="lab" x="420" y="366" text-anchor="middle">相 　（ 讀 音 ）</text>
-
-  <text class="op" x="540" y="272" text-anchor="middle">=</text>
-
-  <!-- 三、霜 -->
-  <text class="glyph red" x="700" y="316" font-size="212" text-anchor="middle">霜</text>
-  <text class="lab" x="700" y="366" text-anchor="middle">今 字 · 霜</text>
-
-  <line x1="80" y1="440" x2="920" y2="440" stroke="#d8d2c4" stroke-width="1"/>
-
-  <text class="cap" x="500" y="500" text-anchor="middle">雨 下 加 相 ， 是 為 霜</text>
-  <text class="cap2" x="500" y="545" text-anchor="middle">霜 ＝ 夜 裡 水 氣 遇 冷 ， 結 在 地 上 的 白</text>
-  <text class="cap2" x="500" y="592" text-anchor="middle" font-size="19">詩 人 把 月 光 看 成 霜 　 · 　 一 次 冷 的 錯 認</text>
+      .cap2{fill:#5b5f66;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:19px;letter-spacing:1.5px}
+      .thin{fill:none;stroke:#a89e8c;stroke-width:2}
+    </style></defs>
+  <rect class="paper" width="1000" height="700"/>
+  <text class="cap" x="60" y="64" font-size="26" text-anchor="start" letter-spacing="4">霜 · 水 汽 冻 成 的 白</text>
+  <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
+  <rect x="92" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
+  <text class="glyph" x="150" y="250" font-size="64" text-anchor="middle">雨</text>
+  <text class="lab" x="150" y="322" font-size="18" text-anchor="middle" letter-spacing="1">天</text>
+  <text class="lab" x="240.0" y="248" font-size="30" text-anchor="middle">＋</text>
+  <rect x="272" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
+  <text class="glyph" x="330" y="250" font-size="64" text-anchor="middle">相</text>
+  <text class="lab" x="330" y="322" font-size="18" text-anchor="middle" letter-spacing="1">声</text>
+  <text class="lab" x="600" y="250" font-size="54" text-anchor="middle">＝</text>
+  <text class="glyph" x="800" y="370" font-size="210" text-anchor="middle">霜</text>
+  <text class="cap2" x="60" y="548" font-size="20" text-anchor="start" letter-spacing="1.5">霜从雨（天象），相声：夜里水汽凝成的白。</text>
+  <text class="cap2" x="60" y="584" font-size="20" text-anchor="start" letter-spacing="1.5">「秋霜」代白发：白、冷、不知不觉来的。</text>
+  <text class="cap2" x="60" y="644" font-size="20" text-anchor="start" letter-spacing="1.5">霜不是一夜下的，是一夜之间看见的。</text>
+  <text class="cap2" x="60" y="680" font-size="20" text-anchor="start" letter-spacing="1.5">所以「何处得」——不是问地方，是问这些年。</text>
 </svg>
