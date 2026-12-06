@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1880" width="1000" height="1880" role="img" aria-label="宿建德江 拼音声调线谱 田字格">
+<rect width="1000" height="1880" fill="#f7f4ec"/>
+<text x="500.0" y="68" font-size="42" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="16">宿　建　德　江</text>
+<text x="500.0" y="102" font-size="18" fill="#5b5f66" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="3">拼 音 声 调 线 谱 · 田 字 格</text>
+<text x="500.0" y="128" font-size="15" fill="#5b5f66" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">红 线 是 声 调 的 走 向 ： 高 处 起 声 ， 低 处 落 声 ； 线 长 音 长 ， 平 声 长 、 仄 声 短</text>
+<line x1="70" y1="142" x2="930" y2="142" stroke="#b9b0a0" stroke-width="1"/>
+<line x1="86" y1="176" x2="961" y2="176" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="182" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">5</text>
+<line x1="86" y1="196" x2="961" y2="196" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="202" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">4</text>
+<line x1="86" y1="216" x2="961" y2="216" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="222" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">3</text>
+<line x1="86" y1="236" x2="961" y2="236" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="242" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">2</text>
+<line x1="86" y1="256" x2="961" y2="256" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="262" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">1</text>
+<line x1="86" y1="176" x2="86" y2="256" stroke="#a89e8c" stroke-width="1.2"/>
+<line x1="961" y1="176" x2="961" y2="256" stroke="#a89e8c" stroke-width="1.2"/>
+<path d="M 125.5 216.0 L 221.5 176.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="125.5" cy="216.0" r="2.6" fill="#9b2d20"/>
+<circle cx="221.5" cy="176.0" r="2.6" fill="#9b2d20"/>
+<text x="173.5" y="298" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>yí</text>
+<rect x="109.5" y="316.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="173.5" y1="319.0" x2="173.5" y2="441.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="112.5" y1="380.0" x2="234.5" y2="380.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="173.5" y="413.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">移</text>
+<path d="M 300.5 176.0 L 396.5 176.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="300.5" cy="176.0" r="2.6" fill="#9b2d20"/>
+<circle cx="396.5" cy="176.0" r="2.6" fill="#9b2d20"/>
+<text x="348.5" y="298" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>zhōu</text>
+<rect x="284.5" y="316.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="348.5" y1="319.0" x2="348.5" y2="441.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="287.5" y1="380.0" x2="409.5" y2="380.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="348.5" y="413.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">舟</text>
+<path d="M 475.5 216.0 L 571.5 176.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="475.5" cy="216.0" r="2.6" fill="#9b2d20"/>
+<circle cx="571.5" cy="176.0" r="2.6" fill="#9b2d20"/>
+<text x="523.5" y="298" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>bó</text>
+<rect x="459.5" y="316.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="523.5" y1="319.0" x2="523.5" y2="441.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="462.5" y1="380.0" x2="584.5" y2="380.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="523.5" y="413.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">泊</text>
+<path d="M 650.5 176.0 L 746.5 176.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="650.5" cy="176.0" r="2.6" fill="#9b2d20"/>
+<circle cx="746.5" cy="176.0" r="2.6" fill="#9b2d20"/>
+<text x="698.5" y="298" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>yān</text>
+<rect x="634.5" y="316.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="698.5" y1="319.0" x2="698.5" y2="441.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="637.5" y1="380.0" x2="759.5" y2="380.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="698.5" y="413.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">烟</text>
+<path d="M 837.5 236.0 L 867.7 256.0 L 909.5 196.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="837.5" cy="236.0" r="2.6" fill="#9b2d20"/>
+<circle cx="909.5" cy="196.0" r="2.6" fill="#9b2d20"/>
+<text x="873.5" y="298" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>zhǔ</text>
+<rect x="809.5" y="316.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="873.5" y1="319.0" x2="873.5" y2="441.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="812.5" y1="380.0" x2="934.5" y2="380.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="873.5" y="413.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">渚</text>
+<line x1="86" y1="516" x2="961" y2="516" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="522" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">5</text>
+<line x1="86" y1="536" x2="961" y2="536" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="542" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">4</text>
+<line x1="86" y1="556" x2="961" y2="556" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="562" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">3</text>
+<line x1="86" y1="576" x2="961" y2="576" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="582" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">2</text>
+<line x1="86" y1="596" x2="961" y2="596" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="602" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">1</text>
+<line x1="86" y1="516" x2="86" y2="596" stroke="#a89e8c" stroke-width="1.2"/>
+<line x1="961" y1="516" x2="961" y2="596" stroke="#a89e8c" stroke-width="1.2"/>
+<path d="M 137.5 516.0 L 209.5 596.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="137.5" cy="516.0" r="2.6" fill="#9b2d20"/>
+<circle cx="209.5" cy="596.0" r="2.6" fill="#9b2d20"/>
+<text x="173.5" y="638" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>rì</text>
+<rect x="109.5" y="656.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="173.5" y1="659.0" x2="173.5" y2="781.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="112.5" y1="720.0" x2="234.5" y2="720.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="173.5" y="753.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">日</text>
+<path d="M 312.5 516.0 L 384.5 596.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="312.5" cy="516.0" r="2.6" fill="#9b2d20"/>
+<circle cx="384.5" cy="596.0" r="2.6" fill="#9b2d20"/>
+<text x="348.5" y="638" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>mù</text>
+<rect x="284.5" y="656.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="348.5" y1="659.0" x2="348.5" y2="781.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="287.5" y1="720.0" x2="409.5" y2="720.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="348.5" y="753.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">暮</text>
+<path d="M 487.5 516.0 L 559.5 596.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="487.5" cy="516.0" r="2.6" fill="#9b2d20"/>
+<circle cx="559.5" cy="596.0" r="2.6" fill="#9b2d20"/>
+<text x="523.5" y="638" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>kè</text>
+<rect x="459.5" y="656.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="523.5" y1="659.0" x2="523.5" y2="781.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="462.5" y1="720.0" x2="584.5" y2="720.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="523.5" y="753.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">客</text>
+<path d="M 650.5 556.0 L 746.5 516.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="650.5" cy="556.0" r="2.6" fill="#9b2d20"/>
+<circle cx="746.5" cy="516.0" r="2.6" fill="#9b2d20"/>
+<text x="698.5" y="638" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>chóu</text>
+<rect x="634.5" y="656.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="698.5" y1="659.0" x2="698.5" y2="781.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="637.5" y1="720.0" x2="759.5" y2="720.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="698.5" y="753.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">愁</text>
+<path d="M 825.5 516.0 L 921.5 516.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="825.5" cy="516.0" r="2.6" fill="#9b2d20"/>
+<circle cx="921.5" cy="516.0" r="2.6" fill="#9b2d20"/>
+<text x="873.5" y="638" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>xīn</text>
+<rect x="809.5" y="656.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="873.5" y1="659.0" x2="873.5" y2="781.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="812.5" y1="720.0" x2="934.5" y2="720.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="873.5" y="753.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">新</text>
+<line x1="86" y1="856" x2="961" y2="856" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="862" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">5</text>
+<line x1="86" y1="876" x2="961" y2="876" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="882" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">4</text>
+<line x1="86" y1="896" x2="961" y2="896" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="902" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">3</text>
+<line x1="86" y1="916" x2="961" y2="916" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="922" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">2</text>
+<line x1="86" y1="936" x2="961" y2="936" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="942" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">1</text>
+<line x1="86" y1="856" x2="86" y2="936" stroke="#a89e8c" stroke-width="1.2"/>
+<line x1="961" y1="856" x2="961" y2="936" stroke="#a89e8c" stroke-width="1.2"/>
+<path d="M 137.5 916.0 L 167.7 936.0 L 209.5 876.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="137.5" cy="916.0" r="2.6" fill="#9b2d20"/>
+<circle cx="209.5" cy="876.0" r="2.6" fill="#9b2d20"/>
+<text x="173.5" y="978" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>yě</text>
+<rect x="109.5" y="996.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="173.5" y1="999.0" x2="173.5" y2="1121.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="112.5" y1="1060.0" x2="234.5" y2="1060.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="173.5" y="1093.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">野</text>
+<path d="M 312.5 856.0 L 384.5 936.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="312.5" cy="856.0" r="2.6" fill="#9b2d20"/>
+<circle cx="384.5" cy="936.0" r="2.6" fill="#9b2d20"/>
+<text x="348.5" y="978" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>kuàng</text>
+<rect x="284.5" y="996.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="348.5" y1="999.0" x2="348.5" y2="1121.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="287.5" y1="1060.0" x2="409.5" y2="1060.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="348.5" y="1093.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">旷</text>
+<path d="M 475.5 856.0 L 571.5 856.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="475.5" cy="856.0" r="2.6" fill="#9b2d20"/>
+<circle cx="571.5" cy="856.0" r="2.6" fill="#9b2d20"/>
+<text x="523.5" y="978" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>tiān</text>
+<rect x="459.5" y="996.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="523.5" y1="999.0" x2="523.5" y2="1121.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="462.5" y1="1060.0" x2="584.5" y2="1060.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="523.5" y="1093.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">天</text>
+<path d="M 650.5 856.0 L 746.5 856.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="650.5" cy="856.0" r="2.6" fill="#9b2d20"/>
+<circle cx="746.5" cy="856.0" r="2.6" fill="#9b2d20"/>
+<text x="698.5" y="978" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>dī</text>
+<rect x="634.5" y="996.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="698.5" y1="999.0" x2="698.5" y2="1121.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="637.5" y1="1060.0" x2="759.5" y2="1060.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="698.5" y="1093.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">低</text>
+<path d="M 837.5 856.0 L 909.5 936.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="837.5" cy="856.0" r="2.6" fill="#9b2d20"/>
+<circle cx="909.5" cy="936.0" r="2.6" fill="#9b2d20"/>
+<text x="873.5" y="978" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>shù</text>
+<rect x="809.5" y="996.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="873.5" y1="999.0" x2="873.5" y2="1121.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="812.5" y1="1060.0" x2="934.5" y2="1060.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="873.5" y="1093.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">树</text>
+<line x1="86" y1="1196" x2="961" y2="1196" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="1202" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">5</text>
+<line x1="86" y1="1216" x2="961" y2="1216" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="1222" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">4</text>
+<line x1="86" y1="1236" x2="961" y2="1236" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="1242" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">3</text>
+<line x1="86" y1="1256" x2="961" y2="1256" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="1262" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">2</text>
+<line x1="86" y1="1276" x2="961" y2="1276" stroke="#a89e8c" stroke-width="1"/>
+<text x="72" y="1282" font-size="14" fill="#8b8377" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif' letter-spacing="0">1</text>
+<line x1="86" y1="1196" x2="86" y2="1276" stroke="#a89e8c" stroke-width="1.2"/>
+<line x1="961" y1="1196" x2="961" y2="1276" stroke="#a89e8c" stroke-width="1.2"/>
+<path d="M 125.5 1196.0 L 221.5 1196.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="125.5" cy="1196.0" r="2.6" fill="#9b2d20"/>
+<circle cx="221.5" cy="1196.0" r="2.6" fill="#9b2d20"/>
+<text x="173.5" y="1318" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>jiāng</text>
+<rect x="109.5" y="1336.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="173.5" y1="1339.0" x2="173.5" y2="1461.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="112.5" y1="1400.0" x2="234.5" y2="1400.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="173.5" y="1433.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">江</text>
+<path d="M 300.5 1196.0 L 396.5 1196.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="300.5" cy="1196.0" r="2.6" fill="#9b2d20"/>
+<circle cx="396.5" cy="1196.0" r="2.6" fill="#9b2d20"/>
+<text x="348.5" y="1318" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>qīng</text>
+<rect x="284.5" y="1336.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="348.5" y1="1339.0" x2="348.5" y2="1461.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="287.5" y1="1400.0" x2="409.5" y2="1400.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="348.5" y="1433.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">清</text>
+<path d="M 487.5 1196.0 L 559.5 1276.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="487.5" cy="1196.0" r="2.6" fill="#9b2d20"/>
+<circle cx="559.5" cy="1276.0" r="2.6" fill="#9b2d20"/>
+<text x="523.5" y="1318" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>yuè</text>
+<rect x="459.5" y="1336.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="523.5" y1="1339.0" x2="523.5" y2="1461.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="462.5" y1="1400.0" x2="584.5" y2="1400.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="523.5" y="1433.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">月</text>
+<path d="M 662.5 1196.0 L 734.5 1276.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="662.5" cy="1196.0" r="2.6" fill="#9b2d20"/>
+<circle cx="734.5" cy="1276.0" r="2.6" fill="#9b2d20"/>
+<text x="698.5" y="1318" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>jìn</text>
+<rect x="634.5" y="1336.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="698.5" y1="1339.0" x2="698.5" y2="1461.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="637.5" y1="1400.0" x2="759.5" y2="1400.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="698.5" y="1433.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">近</text>
+<path d="M 825.5 1236.0 L 921.5 1196.0" fill="none" stroke="#9b2d20" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="825.5" cy="1236.0" r="2.6" fill="#9b2d20"/>
+<circle cx="921.5" cy="1196.0" r="2.6" fill="#9b2d20"/>
+<text x="873.5" y="1318" font-size="21" fill="#4a4f57" text-anchor="middle" font-family='"Noto Serif","DejaVu Serif",serif'>rén</text>
+<rect x="809.5" y="1336.0" width="128.0" height="128.0" fill="none" stroke="#c4baa6" stroke-width="1.2"/>
+<line x1="873.5" y1="1339.0" x2="873.5" y2="1461.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="812.5" y1="1400.0" x2="934.5" y2="1400.0" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="873.5" y="1433.28" font-size="76.0" fill="#1f2328" text-anchor="middle" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">人</text>
+<line x1="70" y1="1536" x2="930" y2="1536" stroke="#c9c0ae" stroke-width="1"/>
+<text x="86" y="1568" font-size="16" fill="#5b5f66" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="1">四 声 的 走 向</text>
+<path d="M 86.0 1618.0 L 146.0 1618.0" fill="none" stroke="#9b2d20" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="1636" font-size="15" fill="#1f2328" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">一声 ˉ 高平</text>
+<text x="170" y="1658" font-size="13" fill="#8b8377" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="1">春 风 花 知 声</text>
+<path d="M 506.0 1640.0 L 566.0 1618.0" fill="none" stroke="#9b2d20" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590" y="1636" font-size="15" fill="#1f2328" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">二声 ˊ 上扬</text>
+<text x="590" y="1658" font-size="13" fill="#8b8377" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="1">眠 闻 来 啼 觉</text>
+<path d="M 86.0 1731.0 L 111.2 1742.0 L 146.0 1709.0" fill="none" stroke="#9b2d20" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="1716" font-size="15" fill="#1f2328" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">三声 ˇ 先降后升</text>
+<text x="170" y="1738" font-size="13" fill="#8b8377" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="1">晓 鸟 雨 少</text>
+<path d="M 506.0 1698.0 L 566.0 1742.0" fill="none" stroke="#9b2d20" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590" y="1716" font-size="15" fill="#1f2328" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">四声 ˋ 直落</text>
+<text x="590" y="1738" font-size="13" fill="#8b8377" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="1">不 处 夜 落</text>
+<text x="86" y="1764" font-size="14" fill="#5b5f66" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">平 声 （一 声 、 二 声） 线 长 ， 可 以 拖 ； 仄 声 （三 声 、 四 声） 线 短 ， 收 得 住 。</text>
+<text x="86" y="1788" font-size="14" fill="#5b5f66" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="0">吟 时 一 字 一 顿 ， 句 末 换 气 ； 先 照 红 线 念 三 遍 ， 再 合 书 念 。</text>
+<line x1="70" y1="1822" x2="930" y2="1822" stroke="#b9b0a0" stroke-width="1"/>
+<text x="70" y="1852" font-size="15" fill="#5b5f66" text-anchor="start" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="1">润 泽 说 · 道 可 道 之 唐 诗 · 第 〇五五 课 · 宿建德江</text>
+<text x="930" y="1852" font-size="15" fill="#5b5f66" text-anchor="end" font-family='"Noto Serif CJK SC","Songti SC",serif' letter-spacing="1">拼 音 声 调 线 谱 · 五 度 标 记 法</text>
+</svg>
