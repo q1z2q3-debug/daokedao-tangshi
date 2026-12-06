@@ -20,8 +20,10 @@ from pinyin_tone_score import build as build_score  # noqa: E402
 import tangshi_build as tb  # noqa: E402
 import data_055_059 as d1  # noqa: E402
 import data_060_064 as d2  # noqa: E402
+import data_065_069 as d3  # noqa: E402
+import data_070_074 as d4  # noqa: E402
 
-LESSONS = d1.L + d2.L
+LESSONS = d1.L + d2.L + d3.L + d4.L
 FIG = os.path.join(ROOT, "docs", "fig")
 KE = os.path.join(ROOT, "课")
 

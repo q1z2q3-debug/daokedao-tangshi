@@ -8,7 +8,7 @@
       .thin{fill:none;stroke:#a89e8c;stroke-width:2}
     </style></defs>
 <rect class="paper" width="1000" height="700"/>
-  <text class="cap" x="60" y="64" font-size="26" text-anchor="start" letter-spacing="4">尽 · 到 头 · 没 了</text>
+  <text class="cap" x="60" y="64" font-size="26" text-anchor="start" letter-spacing="4">尽 · 到 头</text>
   <line class="thin" x1="60" y1="86" x2="940" y2="86"/>
   <rect x="92" y="170" width="116" height="116" rx="10" fill="none" stroke="#c9bfa9" stroke-width="2"/>
   <text class="glyph" x="150" y="250" font-size="64" text-anchor="middle">尺</text>
@@ -20,7 +20,7 @@
   <text class="lab" x="600" y="250" font-size="54" text-anchor="middle">＝</text>
   <text class="glyph" x="800" y="370" font-size="210" text-anchor="middle">尽</text>
   <text class="cap2" x="60" y="548" font-size="20" text-anchor="start" letter-spacing="1.5">尽（盡）本义是器中空了，洗刷干净。</text>
-  <text class="cap2" x="60" y="584" font-size="20" text-anchor="start" letter-spacing="1.5">引申为“到头、没有了”：鸟飞尽、花落尽。</text>
-  <text class="cap2" x="60" y="644" font-size="20" text-anchor="start" letter-spacing="1.5">“高飞尽”：飞得高，飞得远，直到看不见。</text>
-  <text class="cap2" x="60" y="680" font-size="20" text-anchor="start" letter-spacing="1.5">一个字把天空腾空了，才有后面的“相看”。</text>
+  <text class="cap2" x="60" y="584" font-size="20" text-anchor="start" letter-spacing="1.5">引申为完、到头、穷尽。</text>
+  <text class="cap2" x="60" y="644" font-size="20" text-anchor="start" letter-spacing="1.5">“无尽时”：没有尽头。</text>
+  <text class="cap2" x="60" y="680" font-size="20" text-anchor="start" letter-spacing="1.5">三个字把人的去处，说成了天。</text>
 </svg>

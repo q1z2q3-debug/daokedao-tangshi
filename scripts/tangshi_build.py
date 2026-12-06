@@ -72,6 +72,12 @@ def page(d, score_path, zs_path):
     qs = "\n".join(f'  <li>{q}<span class="ans">要点：{a}</span></li>' for q, a in par["questions"])
     cuo = "\n".join(f"  <p>{c}</p>" for c in par["cuo"])
     zyp = "\n".join(f"  <p>{p}</p>" for p in par["ziyuan"])
+    if par.get("tili"):
+        t_t, t_ps = par["tili"]
+        tili = (f"  <h2>这一课的体例</h2>\n  <h3>{t_t}</h3>\n"
+                + "\n".join(f"  <p>{p}</p>" for p in t_ps))
+    else:
+        tili = ""
     fig = (f'  <figure class="fig"><img class="svgfig" src="fig/{d["img"]}" alt="{d["title"]} · {d["imgcap"]}">'
            f'<figcaption>{d["title"]} · {d["imgcap"]}</figcaption></figure>\n') if d.get("img") else ""
     body = f'''<body class="v-kid"><div class="page">
@@ -126,6 +132,7 @@ def page(d, score_path, zs_path):
   <h2>为什么第{d["ord"]}首是它</h2>
 {why}
 
+{tili}
   <h2>结构：{par["structname"]}</h2>
   <table>
   <thead><tr><th>句</th><th>写什么</th><th>作用</th></tr></thead>
