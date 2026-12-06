@@ -1,4 +1,5 @@
-音频/*.wav
-图/*.png
-/tmp/
-.DS_Store
+dist/apk-*/app/src/main/assets/
+dist/apk-*/build/
+dist/apk-*/.debug.keystore
+*.idsig
+*.keystore
