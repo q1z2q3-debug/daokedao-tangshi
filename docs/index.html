@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>润泽说 道可道之唐诗 · 蒙学读本</title>
+<meta name="description" content="一课一唐诗人，九十九首启蒙唐诗：双页对读、拼音声调线谱＋田字格、字源图、跟读音轨、主图。">
+<meta property="og:title" content="润泽说 道可道之唐诗 · 九十九课">
+<meta property="og:image" content="https://q1z2q3-debug.github.io/daokedao-tangshi/fig/%E5%B0%81%E9%9D%A2-%E9%81%93%E5%8F%AF%E9%81%93%E4%B9%8B%E5%94%90%E8%AF%97.jpg">
 <style>
 :root{--paper:#f7f4ec;--ink:#1f2328;--ink2:#5b5f66;--line:#ded5c2;--red:#9b2d20;}
 *{box-sizing:border-box}
@@ -19,6 +22,9 @@ h1{font-size:34px;letter-spacing:.22em;text-align:center;margin:46px 0 6px;font-
 .meta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:24px 0 0}
 .meta span{border:1px solid var(--line);padding:5px 12px;font-size:12.5px;letter-spacing:.12em;color:var(--ink2);background:#fffdf7}
 h2{font-size:16px;letter-spacing:.16em;margin:56px 0 14px;padding-left:12px;border-left:4px solid var(--red);font-weight:600}
+.cover{margin:34px auto 0;max-width:400px}
+.cover img{width:100%;display:block;border:1px solid var(--line);box-shadow:0 12px 34px rgba(60,45,30,.14)}
+.cover figcaption{text-align:center;font-size:12.5px;color:var(--ink2);letter-spacing:.12em;margin-top:10px}
 .lessons{display:grid;gap:12px}
 a.card{display:flex;justify-content:space-between;align-items:center;gap:16px;
  background:#fffdf7;border:1px solid var(--line);padding:18px 20px;text-decoration:none;color:var(--ink);
@@ -34,11 +40,23 @@ td.k{color:var(--red);white-space:nowrap;letter-spacing:.06em}
 .mono{font-family:"Noto Serif","DejaVu Serif",serif;letter-spacing:.04em}
 footer{margin-top:60px;border-top:1px solid var(--line);padding-top:14px;
  font-size:12.5px;color:var(--ink2);letter-spacing:.1em;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media (max-width:520px){
+ .page{padding:32px 18px 64px}
+ h1{font-size:28px;margin:34px 0 4px}
+ .top{flex-wrap:wrap;gap:2px 10px;font-size:11.5px}
+ .cover{max-width:100%}
+ a.card{flex-wrap:wrap;gap:4px 12px;padding:14px 16px}
+ a.card .n{flex:0 0 auto;font-size:11.5px}
+ a.card .t{flex:1 1 auto;white-space:nowrap;font-size:19px}
+ a.card .d{flex:1 1 100%;font-size:12px}
+ table{font-size:13px}
+ th,td{padding:7px 8px}
+}
 </style>
 </head>
 <body>
 <div class="page">
-  <div class="top"><span>润泽说 道可道之唐诗 · 蒙学</span><span>v1.7.1 · 九十九课 · 图文音齐</span></div>
+  <div class="top"><span>润泽说 道可道之唐诗 · 蒙学</span><span>v1.7.2 · 九十九课 · 封面出、图文音齐</span></div>
 
   <h1>唐　诗</h1>
   <div class="sub">润 泽 说 · 道 可 道 · 蒙 学 读 本</div>
@@ -51,6 +69,8 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:14px;
   <div class="meta">
     <span>九辑 · 九十九首</span><span>初段 3–6 岁 18 首</span><span>中段 6–8 岁 42 首</span><span>高段 8–11 岁 39 首</span>
   </div>
+
+  <figure class="cover"><a href="lesson001.html"><img src="fig/封面-道可道之唐诗.jpg" alt="《润泽说 道可道之唐诗》封面：月洞门内一卷溪山，孩子背影扶卷"></a><figcaption>封面 · 月洞门里一卷溪山，孩子扶卷回望</figcaption></figure>
 
   <h2>已开之课</h2>
   <div class="lessons">
